@@ -1,0 +1,422 @@
+real English film names (TMDB): 19315
+English dictionaries: bg 63618, cs 146122, da 70804, de 260450, el 81910, es 74491, fi 42593, fr 185973, he 40709, hu 72227, it 121281, lt 16564, lv 49215, nb 27340, nl 76130, pl 260000, pt 57904, ro 44182, ru 175931, sk 65326, sl 225858, sq 38457, sv 27885, tr 38218, uk 94
+   real Arabic titles/descriptions from the English copy: 3451
+ar_shahid      OK     71 channels    9836 programmes    256 KB
+   real Arabic titles/descriptions from the English copy: 4446
+ar_osn         OK     65 channels    5946 programmes    309 KB
+ar_elcinema    OK     92 channels    4620 programmes    171 KB
+   real Arabic titles/descriptions from the English copy: 1204
+ar_bein        OK     70 channels    5666 programmes     65 KB
+   real Arabic titles/descriptions from the English copy: 272
+ar_rotana      OK      7 channels     469 programmes     23 KB
+ar_aljazeera   OK      2 channels     139 programmes      4 KB
+ar_beinsports  OK     31 channels    2517 programmes     65 KB
+ar_roya        OK      7 channels    1285 programmes     26 KB
+ar_art         FAIL empty guide
+ar_ayn         OK      4 channels     642 programmes      8 KB
+ar_snrt        FAIL empty guide
+ar_lbci        OK      1 channels      93 programmes      4 KB
+ar_tunisia     OK      2 channels     156 programmes      6 KB
+ar_trt         FAIL no grab output
+eg             FAIL HTTP Error 404: Not Found
+ae             OK    806 channels   65485 programmes   1212 KB
+sa             OK     30 channels    4301 programmes     72 KB
+bein           OK     78 channels    2520 programmes     30 KB
+   English titles: 15196/15198 (99%)
+it             OK    151 channels   15198 programmes   1408 KB
+   English titles: 89537/89543 (99%)
+pl             OK    590 channels   89543 programmes   7713 KB
+   quality gate: Magenta.Sport.8.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Magenta.Sport.4K.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: CGTN.DOCUMENTARY.HD.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Fashion.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ERT.COSMOS.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Al.Jazeera.English.HD.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: FREEDOM.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: 1+1.Marathon.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV5MONDE.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Euronews.Italian.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Euronews.Russian.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Al.Arabiya.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΕΠΙΛΟΓΕΣ.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: EURO.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: GNOMI.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΛΥΧΝΟΣ.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΑRT.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: SUPER.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΑΛΗΘΕΙΑ.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΠΑΤΡΙΔΑ.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DIKTYO1.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΙTV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΣΑΤ.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: IRIDA.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: KOS.TV.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: ΘΑΡΡΙ.gr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: VOLCANO.gr dropped (no real schedule: the same few titles in long blocks)
+   English titles: 20761/20890 (99%)
+gr             OK    275 channels   20890 programmes   1746 KB
+   quality gate: Carthage+.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Sky.News.Arabia.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Télé.Maroc.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Lana.TV.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Euro.Star.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Al.Masriya.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: KITCHEN.MANIA.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Iqraa.International.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: HANNIBAL.TV.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Syria.TV.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DMC.Drama.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: EXPLORE.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DMC.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Watania.2.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Bahia.TV.fr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Dizi.fr dropped (no real schedule: the same few titles in long blocks)
+   English titles: 33848/33872 (99%)
+fr             OK    392 channels   33872 programmes   2778 KB
+   quality gate: Panjab.Radio.uk dropped (no real schedule: the same few titles in long blocks)
+uk             OK    382 channels   30185 programmes   1311 KB
+   English titles: 34400/34408 (99%)
+ro             OK    355 channels   34408 programmes   1501 KB
+   English titles: 69641/69684 (99%)
+ua             OK   1123 channels   69684 programmes   1574 KB
+   quality gate: Fight.Network.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Hype.FM.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: SRT.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Bap.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Drina.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Fokus.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.HIT.plus.Batočina.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Mačva.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Priboj.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Strela.rs dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Zvezda.TV.rs dropped (no real schedule: the same few titles in long blocks)
+   English titles: 80229/80298 (99%)
+rs             OK    688 channels   80298 programmes   6411 KB
+   quality gate: NONSTOP.hr dropped (no real schedule: the same few titles in long blocks)
+   English titles: 18420/18431 (99%)
+hr             OK    194 channels   18431 programmes   1315 KB
+   English titles: 19294/19304 (99%)
+ba             OK    229 channels   19304 programmes   1989 KB
+   quality gate: DTV.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Dream.Porn.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Fax.News.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: IPKO.Promo.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: K-Sport.4.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Life.HD.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Premium.Channel.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: RTSH.Muzike.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Star.Plus.TV.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Suite.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Festina.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Mitrovica.al dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Tao.Tao.al dropped (no real schedule: the same few titles in long blocks)
+   English titles: 9979/9984 (99%)
+al             OK    161 channels    9984 programmes    507 KB
+   English titles: 2318/2319 (99%)
+bg             OK     58 channels    2319 programmes    151 KB
+   English titles: 14701/14704 (99%)
+hu             OK    159 channels   14704 programmes   1528 KB
+   English titles: 6747/6754 (99%)
+il             OK    107 channels    6754 programmes    764 KB
+oe_egypt1      OK     94 channels    4303 programmes    177 KB
+oe_egypt2      OK     94 channels    4350 programmes    137 KB
+oe_uae1        OK    806 channels   49964 programmes   1400 KB
+oe_uae2        FAIL no element found: line 1, column 0
+oe_uae3        OK     63 channels    4749 programmes    118 KB
+oe_uae4        OK     63 channels    2796 programmes     70 KB
+oe_uae5        FAIL no element found: line 1, column 0
+oe_uae6        OK     24 channels    1731 programmes     45 KB
+oe_uaepremium2 FAIL no element found: line 1, column 0
+oe_uaepremium3 FAIL no element found: line 1, column 0
+oe_qatar1      OK     31 channels    1106 programmes     27 KB
+oe_qatar2      OK     35 channels    1208 programmes     12 KB
+oe_qatar3      OK     39 channels    1309 programmes     12 KB
+oe_qatar4      OK     33 channels    2829 programmes     28 KB
+oe_qatar5      OK     31 channels    3297 programmes     40 KB
+oe_qatar6      OK      7 channels      89 programmes      1 KB
+oe_qatarpremium FAIL no element found: line 1, column 0
+oe_saudiarabia1 OK    132 channels    4715 programmes    171 KB
+oe_saudiarabia2 OK    132 channels    4715 programmes    145 KB
+oe_saudiarabia3 OK      5 channels     420 programmes     16 KB
+oe_saudiarabia4 OK      5 channels     420 programmes     19 KB
+oe_arabiapremiumar FAIL no element found: line 1, column 0
+   English titles: 41129/41133 (99%)
+oe_poland      OK    487 channels   41133 programmes   3958 KB
+   English titles: 41700/41705 (99%)
+oe_poland1     OK    566 channels   41705 programmes   1955 KB
+   English titles: 44057/44063 (99%)
+oe_poland2     OK    602 channels   44063 programmes    690 KB
+oe_polandpremium FAIL no element found: line 1, column 0
+sa1            FAIL HTTP Error 404: Not Found
+aljazeera      OK      1 channels     108 programmes      2 KB
+   English titles: 21495/21650 (99%)
+de             OK    251 channels   21650 programmes   3119 KB
+   English titles: 13743/13745 (99%)
+at             OK    136 channels   13745 programmes   2606 KB
+   quality gate: Camera.dei.Deputati.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Inter.TV.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Canal.11.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: First.Channel.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Phoenix.Info.News.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: CGTN.Documentary.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: SYLT1.ch dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.Rheintal.ch dropped (no real schedule: the same few titles in long blocks)
+   English titles: 56775/63502 (89%)
+ch             OK    721 channels   63502 programmes   5350 KB
+   quality gate: ESPN.Premium.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Film1.Pakket.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Hindi.Pakket.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Turks.Pakket.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Viaplay.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Ziggo.Sport.Extra.nl dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Ziggo.Sport.Totaal.nl dropped (no real schedule: the same few titles in long blocks)
+   English titles: 16436/16436 (100%)
+nl             OK    151 channels   16436 programmes   1474 KB
+   quality gate: Aristo.TV.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Volksmusik.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: meinTVshop.(MTVS).be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Cubavisión.Internacional.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Óčko.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: KICC.TV.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: GeniusPlusTV.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: TV.8.Russia.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Hitradio.OE3.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: 4Fun.Fit.&.Dance.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: 2M.Monde.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: JML.Direct.be dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Takbeer.TV.be dropped (no real schedule: the same few titles in long blocks)
+   English titles: 37312/57292 (65%)
+be             OK    568 channels   57292 programmes   5850 KB
+   quality gate: DAZN.3.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DAZN.4.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DAZN.LaLiga.2.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: LaLiga.TV.Hypermotion.3.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Movistar.Liga.de.Campeones.2.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Movistar.Liga.de.Campeones.3.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Movistar.Liga.de.Campeones.4.es dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Primera.Federación.es dropped (no real schedule: the same few titles in long blocks)
+   English titles: 19487/19501 (99%)
+es             OK    232 channels   19501 programmes   2011 KB
+   quality gate: Canal.Galeria.pt dropped (no real schedule: the same few titles in long blocks)
+   English titles: 15420/15510 (99%)
+pt             OK    170 channels   15510 programmes   1389 KB
+   English titles: 25348/25354 (99%)
+cz             OK    469 channels   25354 programmes   2689 KB
+   English titles: 17988/18005 (99%)
+sk             OK    160 channels   18005 programmes   1815 KB
+   quality gate: EKOL.TV.tr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: HALK.TV.tr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: KIBRIS.TV.tr dropped (no real schedule: the same few titles in long blocks)
+   quality gate: KANAL.T.tr dropped (no real schedule: the same few titles in long blocks)
+   English titles: 21749/21764 (99%)
+tr             OK    273 channels   21764 programmes   1686 KB
+   English titles: 13884/13896 (99%)
+tr2            OK    140 channels   13896 programmes    169 KB
+   quality gate: YouSee.Premiere.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: HBO.Max.Standard.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: C.More.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Min.Bio.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Dansk.Filmskat.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: SkyShowtime.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Youtube.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Nick+.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Nordisk.Film+.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DRTV.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: HBO.Max.Standard.+.Sport.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: BBC.Nordic+.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: Køge.tv.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: VråNet.Info.dk dropped (no real schedule: the same few titles in long blocks)
+   quality gate: DanmarkC.TV.dk dropped (no real schedule: the same few titles in long blocks)
+   English titles: 13429/13431 (99%)
+dk             OK    135 channels   13431 programmes   1714 KB
+   English titles: 9567/9567 (100%)
+no             OK    125 channels    9567 programmes    839 KB
+   English titles: 8281/13490 (61%)
+se             OK    123 channels   13490 programmes   1296 KB
+   English titles: 9956/9956 (100%)
+fi             OK     98 channels    9956 programmes   1073 KB
+   English titles: 8036/8044 (99%)
+lt             OK     75 channels    8044 programmes    847 KB
+   English titles: 10494/10500 (99%)
+lv             OK     99 channels   10500 programmes    769 KB
+   quality gate: Smile.TV.cy dropped (no real schedule: the same few titles in long blocks)
+   quality gate: RIK.HD.cy dropped (no real schedule: the same few titles in long blocks)
+   English titles: 9733/9736 (99%)
+cy             OK     79 channels    9736 programmes    472 KB
+ie             OK    159 channels   17346 programmes   1206 KB
+   English titles: 988/988 (100%)
+sportklub      OK     16 channels     988 programmes     52 KB
+crowd_ar       FAIL not made in this run
+   English titles: 0/114 (0%)
+alkass         OK      8 channels     114 programmes      1 KB
+   English titles: 20183/21101 (95%)
+rytec_it       OK    131 channels   21101 programmes   1235 KB
+   English titles: 3371/3384 (99%)
+rytec_it_sm    OK     37 channels    3384 programmes    178 KB
+   English titles: 5533/8595 (64%)
+rytec_gr       OK     77 channels    8595 programmes    726 KB
+   English titles: 14496/15466 (93%)
+rytec_ro       OK     80 channels   15466 programmes    746 KB
+   English titles: 9507/10310 (92%)
+rytec_bg       OK    119 channels   10310 programmes    761 KB
+   English titles: 9800/9809 (99%)
+rytec_hr       OK     69 channels    9809 programmes    945 KB
+   English titles: 8523/8904 (95%)
+rytec_hr_x     OK     52 channels    8904 programmes    699 KB
+   English titles: 6731/6894 (97%)
+rytec_hr_sm    OK    123 channels    6894 programmes    862 KB
+   English titles: 7846/7871 (99%)
+rytec_rs       OK     65 channels    7871 programmes    609 KB
+   English titles: 11291/11557 (97%)
+rytec_rs_x     OK     82 channels   11557 programmes    879 KB
+   English titles: 4423/4423 (100%)
+rytec_si       OK     38 channels    4423 programmes    386 KB
+   English titles: 8155/8159 (99%)
+rytec_fr       OK     62 channels    8159 programmes    964 KB
+   English titles: 5616/12028 (46%)
+rytec_news     OK     55 channels   12028 programmes    339 KB
+osn_ar         FAIL empty guide
+   English titles: 0/0 (0%)
+art            FAIL empty guide
+   English titles: 0/8501 (0%)
+iptvepg_eg     OK     88 channels    8501 programmes    117 KB
+   English titles: 0/9234 (0%)
+iptvepg_sa     OK    138 channels    9234 programmes     40 KB
+   English titles: 0/4176 (0%)
+iptvepg_ae     OK     58 channels    4176 programmes     18 KB
+   English titles: 0/269 (0%)
+snrt_site      OK      4 channels     269 programmes      3 KB
+   English titles: 0/123 (0%)
+alwan          OK      1 channels     123 programmes      1 KB
+   English titles: 0/3993 (0%)
+mena_unified   OK     35 channels    3993 programmes     85 KB
+   English titles: 0/102 (0%)
+medi1_site     OK      3 channels     102 programmes      4 KB
+ar_from_eu     OK     78 channels    5298 programmes (extracted)
+time anchor oe_saudiarabia2 not used today: no clear agreement with the official sites
+time anchor oe_saudiarabia4 not used today: no clear agreement with the official sites
+time anchor oe_uae1 not used today: off by -3.0 h (10/13 channels)
+time anchor oe_egypt1 not used today: off by -2.0 h (7/8 channels)
+time anchor oe_egypt2 not used today: no clear agreement with the official sites
+time fixed: ar_elcinema      +5.0 h for the file, own shift for 1 channels: elcinema.1354 +6.0h
+time fixed: ar_rotana        +3.0 h for the file, own shift for 1 channels: rotana.434 +4.0h
+time fixed: ae               +0.0 h for the file, own shift for 2 channels: ar:.أل.بي.سي.سات.ae +1.0h, beIN.Sports.HD.ae +3.0h
+time fixed: bein             -2.0 h for the file
+time fixed: oe_egypt1        +2.0 h for the file, own shift for 2 channels: إل بي سي.eg +3.0h, إم بي سي 5.eg +3.0h
+time fixed: oe_uae1          +0.0 h for the file, own shift for 2 channels: ar:.أل.بي.سي.سات.ae +1.0h, beIN.Sports.HD.ae +3.0h
+time fixed: oe_qatar2        -3.0 h for the file
+time fixed: oe_qatar3        -3.0 h for the file
+time fixed: oe_qatar4        -3.0 h for the file
+eu time fixed: it           1 channels: NHK.World.TV.HD.it -2h
+eu time fixed: pl           2 channels: BBC.World.News.pl +1h, Fashion.TV.pl +1h
+eu time fixed: fr           7 channels: Arte...fr +1h, Bloomberg.PAN-European.fr +1h, France.2..fr +1h, France.3..fr +1h, France.4..fr +1h, France.5..fr +1h
+eu time fixed: ro           14 channels: BabyTV.ro +2h, Bloomberg.ro +2h, CGTN.ro -1h, Extreme.Sports.ro +1h, Mezzo.Live.HD.ro +1h, Mezzo.ro +1h
+eu time fixed: ua           3 channels: BBC.News.[EU].ua -1h, Erox.(для.Украины).[EU].ua -1h, Erox.[EU].ua -1h
+eu time fixed: rs           175 channels: 24Kitchen.rs -1h, 360.Tune.box.rs +2h, ADRIA.TV.rs -1h, AMC.rs -1h, AXN.rs -1h, Agro.TV.rs -1h
+eu time fixed: hr           3 channels: Adult.Channel.hr -1h, Eurosport.2.hr -2h, Reality.Kings.hr -1h
+eu time fixed: ba           2 channels: Al.Jazeera.Arabic.(BIH).ba +1h, Current.Time.(BIH).ba +1h
+eu time fixed: al           1 channels: Power.Turk.al -2h
+eu time fixed: hu           2 channels: English.Club.TV.hu -1h, Motorvision.TV.hu +1h
+eu time fixed: oe_poland    1 channels: CURRENTTIMETV.pl +1h
+eu time fixed: de           2 channels: Adult.Channel.de -1h, Kanal.7.Int.de -1h
+eu time fixed: at           2 channels: CNBC.at +1h, CNN.at +1h
+eu time fixed: ch           5 channels: Espreso.TV.ch -2h, Trace.Latina.ch +1h, Trace.Urban.ch +2h, i24.News.Français.ch +1h, i24.News.ch -1h
+eu time fixed: nl           1 channels: Shorts.TV.nl +2h
+eu time fixed: be           2 channels: Disney.Channel.be -1h, Disney.Junior.HD.be -2h
+eu time fixed: es           1 channels: CGTN.Español.es -1h
+eu time fixed: pt           6 channels: Daystar.pt -1h, E!.Entertainment.HD.pt +1h, FTV.HD.pt -1h, Fuel.TV.HD.pt -1h, ID.Investigation.Discovery.pt -2h, Trace.Urban.HD.pt +2h
+eu time fixed: cz           6 channels: Aljazeera.(Arabic).cz -1h, AnimalPlanet.UK.cz +1h, Baby.TV.cz +1h, CCTV4.Europe.cz -1h, Disney.Junior.cz -1h, Jugoton.cz +1h
+eu time fixed: sk           1 channels: Travel.XP.HD.sk -1h
+eu time fixed: tr           5 channels: BBC.News.tr +1h, BLOOMBERG.tr +1h, Bloomberg.tr +1h, CNBC.tr +1h, ENGLISH.CLUB.TV.tr -1h
+eu time fixed: tr2          2 channels: AL.JAZEERA.ARABIC.tr +1h, ENGLISH.CLUB.TV.HD.tr -1h
+eu time fixed: se           1 channels: [FASHTV].FTV.HD.se +1h
+eu time fixed: fi           1 channels: Extreme.Sports.Channel.fi -1h
+eu time fixed: lt           20 channels: AMC.lt +2h, Animal.Planet.lt +2h, BBC.News.lt +2h, Blue.Hustler.lt +2h, CNN.lt +2h, Discovery.lt +2h
+eu time fixed: lv           3 channels: Al.Jazeera.International.HD.lv +1h, Bloomberg.lv +1h, Prime.Fight.HD.lv +1h
+eu time fixed: cy           1 channels: MAD.CY.cy +1h
+eu time fixed: ie           1 channels: Fashion.TV.ie +1h
+eu time fixed: rytec_ro     1 channels: Mezzo.ro +1h
+eu time fixed: rytec_hr     1 channels: BN2.ba +1h
+eu time fixed: rytec_hr_x   2 channels: NickJR.hr +1h, Nickelodeon.hr +1h
+eu time fixed: rytec_hr_sm  1 channels: FilmBoxArthouse.hr +1h
+eu time fixed: rytec_rs     1 channels: TV2.rs +1h
+eu time fixed: rytec_rs_x   3 channels: AXNAdria.rs +1h, BN.rs +1h, SuperstarTV.rs +2h
+eu time fixed: rytec_news   1 channels: BloombergAdria.rs +1h
+eu time fixed: ar_from_eu   3 channels: Al.Jazeera.Arabic.(BIH).ba +1h, Hayat.2.rs -1h, Hayat.Folk.Box.rs -1h
+copied schedules removed: 275 channels
+gold confidence: 433 channels agree >= 80%, 30 between 50 and 80, 2 below 50
+gold: 465 channels from 1057 members (39 sources), 38843 programmes, 0 English titles given their Arabic one
+   gold.mbc5                    ar_shahid/shahid.387937 + ar_osn/osn.9995 + ar_elcinema/elcinema.1354 + iptvepg_eg/MBC5.eg + oe_uae6/MBC5.ae
+   gold.mbc3                    ar_shahid/shahid.409385 + ar_osn/osn.9971 + iptvepg_eg/MBC3.eg + oe_uae6/MBC3.ae + ar_elcinema/elcinema.1241
+   gold.mbc3usa                 ar_shahid/shahid.816771 + oe_saudiarabia3/MBC 3 HD.sa + oe_saudiarabia1/MBC 3.sa + oe_saudiarabia4/MBC 3 HD.sa + oe_saudiarabia2/MBC 3.sa
+   gold.abudhabitvhd            ar_osn/osn.9939 + ar_elcinema/elcinema.1136 + mena_unified/Starz_admnabudhabichannel + ae/Abu.Dhabi.HD.ae + oe_uae1/Abu.Dhabi.HD.ae
+   gold.emirates                ar_elcinema/elcinema.1135 + oe_saudiarabia1/Al Emarat.sa + ae/Emarat.HD.ae + oe_uae1/Emarat.HD.ae + oe_saudiarabia2/Al Emarat.sa
+   gold.rotanakhalijeahd        ar_rotana/rotana.435 + ar_elcinema/elcinema.1149 + ae/Rotana.Khalijia.ae + oe_uae1/Rotana.Khalijia.ae + oe_egypt2/Rotana Khalejia.eg
+   gold.mbc1                    ar_shahid/shahid.387238 + ar_osn/osn.9908 + ae/MBC.1.ae + oe_uae1/MBC.1.ae
+   gold.alarabiya               ar_shahid/shahid.387286 + ar_osn/osn.9970 + iptvepg_eg/العربية.eg + ae/Al.Arabiya.HD.ae
+   gold.alhadath                ar_shahid/shahid.387288 + ar_osn/osn.9910 + iptvepg_eg/الحدث.eg + mena_unified/Starz_alhadath
+   gold.mbcmasr                 ar_shahid/shahid.387290 + ar_osn/osn.9933 + ae/MBC.Masr.HD.ae + oe_uae1/MBC.Masr.HD.ae
+   gold.mbcmasr2                ar_shahid/shahid.387293 + ar_osn/osn.9297 + ae/MBC.Masr.2.HD.ae + oe_uae1/MBC.Masr.2.HD.ae
+   gold.mbc2                    ar_shahid/shahid.400917 + oe_uae6/MBC2.ae + ae/MBC.2.ae + oe_uae1/MBC.2.ae
+tmdb: length of 16 films asked
+tmdb: 655 of 1163 films known (year, original title, poster) - 75 titles asked this run
+films: 322 confirmed by 2+ sources, 735 reruns of the last week, 23 slots shorter than the film
+sports centre: 177 matches (177 first airings, 50 with Arabic names) | cinema: 1163 films (0 with a poster)
+   05/12 07:00  Boston vs Detroit - NBA Cup - 2026 - QF  [beIN Sports 7]
+   05/12 07:00  خليج باديل بطليونية من الرجال/القطر ضد جامعة الدول العربية  [Alkass Two.qa]
+   05/12 07:00  Gulf Padel Championship Youth/Bahrain vs Qatar  [Alkass One, Alkass Eight]
+   05/12 07:30  Bolton Wanderers vs Blackburn Rovers  [beIN_SPORTS2_ENGLISH_Digital_Mono_AR]
+   05/12 07:30  Las Vegas Raiders vs Cleveland Browns - NFL - J12 - Football Américain 2026-2027  [beIN SPORTS FR 1, beIN_SPORTS1_FRENCH_Digital_Mono_AR, beIN_SPORTS1_FRENCH_Digital_Mono_EN]
+   05/12 07:30  QNB Stars League / Qatar VS Al-Markhiya  [Alkass Five]
+   05/12 07:30  QNB Stars League vs Qatar VS  Al  [Alkass_6_AR]
+   05/12 07:30  Washington vs Miami  [logos-_beINSPORTS8_AR]
+history: 2371 channels updated, 2999 kept
+history: 0 channels from the broadcast log of the receiver
+estimated guide: 1934 channels without (enough) real data got 148706 programmes from their repeating grid
+wanted: 0 channels without a guide on the receiver, 0 with a possible match
+schedule fingerprints: 13892 channels, 1972 KB
+per-channel files: 16070 channels from 92 guides, 85 MB, 90s
+real Arabic titles/descriptions (pairs_ar): 9205
+film facts kept for identification: 36309 films
+done: 91/106 guides
+film_ids: 36309 films with their facts, 4000 asked now, 11663 identified (0.97: 10023, 0.88: 1622, 0.85: 18) on 1412 channels
+film_en: 40856 film titles in the foreign guides (bg 1159, cs 2460, da 423, de 5282, el 2388, es 1782, fi 387, fr 1183, he 278, hu 1167, it 2454, lt 728, lv 560, nb 388, nl 2204, pl 7130, pt 796, ro 1688, sk 1095, sl 8923, sq 923, sv 583, tr 1461, uk 3938)
+film_en: English names of the films identified by their facts: cs 54, da 12, de 769, el 3, es 6, fr 87, hu 478, it 250, nb 4, nl 167, pl 1049, ro 603, sk 14, sq 42, sv 16
+film_en: series: 29546 titles in the guides, 2009 asked now, real English names: bg 51, cs 129, da 46, de 282, el 41, es 190, fi 199, fr 196, he 23, hu 261, it 98, nb 20, nl 110, pl 404, pt 73, ro 147, sk 33, sl 12, sv 134, tr 57
+   series pl: Jeźdźcy smoków: Na końcu świata -> Dragons: Race to the Edge
+   series pl: Strażnik Teksasu -> Walker, Texas Ranger
+   series pl: CSI: Kryminalne zagadki Miami -> CSI: Miami
+   series pl: Kości -> Bones
+   series it: Cucine da incubo -> Ramsay's Kitchen Nightmares
+   series it: Lego Masters USA -> LEGO Masters
+   series it: Gomorra - La serie -> Gomorrah
+   series it: War: Il divorzio del secolo -> WAR
+   series he: שינקאליון -> Shinkansen Henkei Robo Shinkalion: THE ANIMATION
+   series he: הסודות של סאלפר ספרינגס -> Secrets of Sulphur Springs
+   series he: הבית של רייבן -> Raven's Home
+   series he: האנה מונטנה -> Hannah Montana
+   series tr: Tiklerimden Fazlasıyım -> Baylen Out Loud
+   series tr: Bir Katilin Alametleri -> Signs of a Psychopath
+   series tr: Bit Pazarı Harikaları -> Flea Market Flip
+   series tr: En Kötü Kabusun -> Your Worst Nightmare
+film_en: 4071 asked, 876 known now; real English names: bg 771, cs 1430, da 199, de 2117, el 588, es 1659, fi 458, fr 1042, he 478, hu 1532, it 1292, lt 353, lv 270, nb 113, nl 557, pl 2377, pt 811, ro 1325, sk 406, sl 1144, sq 85, sv 410, tr 885, uk 14
+   pl: Dom -> Home
+   pl: John Tucker musi odejść -> John Tucker Must Die
+   pl: Władcy umysłów -> The Adjustment Bureau
+   pl: Z Archiwum X: Chcę wierzyć -> The X-Files: I Want to Believe
+   it: Borromini e Bernini. Sfida alla perfezione -> Borromini and Bernini. The Challenge for Perfection
+   it: L'alba dell'Impressionismo: Parigi 1874 -> Dawn of Impressionism: Paris 1874
+   it: Brunello il Visionario Garbato -> Brunello: The Gracious Visionary
+   it: Free Solo - Sfida estrema -> Free Solo
+   sl: 2 pištolja -> 2 Guns
+   sl: Patriota -> The Patriot
+   sl: Alpinista -> The Alpinist
+   sl: Mrtav ladan -> Frozen Stiff
+   el: Επικηρύσσοντας την Πρώην -> The Bounty Hunter
+   el: Απ' τα Κόκαλα Βγαλμένα -> Welcome to 'All Saints
+   el: Η Αόρατη Μάχη -> The Invisible Fight
+   el: Ρουά Ματ -> Fahim
+real Arabic: 45789 (+9205 this run); titles of English guides that have one: 18%
+titles: 9843 unique English, 3673 new | descriptions (36h): 7060 unique, 1263 new
+[en] model ready (spm)
+machine: +73 titles (34301), +210 descriptions (39662, 92% of the next 36h) in 86s

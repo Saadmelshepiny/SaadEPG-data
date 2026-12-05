@@ -1,0 +1,1051 @@
+{
+ "generated": "2026-12-05 09:21 UTC",
+ "files": {
+  "ar_shahid": {
+   "ok": true,
+   "channels": 71,
+   "programmes": 9836,
+   "size_kb": 256,
+   "sec": 0
+  },
+  "ar_osn": {
+   "ok": true,
+   "channels": 65,
+   "programmes": 5946,
+   "size_kb": 309,
+   "sec": 0
+  },
+  "ar_elcinema": {
+   "ok": true,
+   "channels": 92,
+   "programmes": 4620,
+   "size_kb": 171,
+   "sec": 0
+  },
+  "ar_bein": {
+   "ok": true,
+   "channels": 70,
+   "programmes": 5666,
+   "size_kb": 65,
+   "sec": 0
+  },
+  "ar_rotana": {
+   "ok": true,
+   "channels": 7,
+   "programmes": 469,
+   "size_kb": 23,
+   "sec": 0
+  },
+  "ar_aljazeera": {
+   "ok": true,
+   "channels": 2,
+   "programmes": 139,
+   "size_kb": 4,
+   "sec": 0
+  },
+  "ar_beinsports": {
+   "ok": true,
+   "channels": 31,
+   "programmes": 2517,
+   "size_kb": 65,
+   "sec": 0
+  },
+  "ar_roya": {
+   "ok": true,
+   "channels": 7,
+   "programmes": 1285,
+   "size_kb": 26,
+   "sec": 0
+  },
+  "ar_art": {
+   "ok": false,
+   "error": "empty guide"
+  },
+  "ar_ayn": {
+   "ok": true,
+   "channels": 4,
+   "programmes": 642,
+   "size_kb": 8,
+   "sec": 0
+  },
+  "ar_snrt": {
+   "ok": false,
+   "error": "empty guide"
+  },
+  "ar_lbci": {
+   "ok": true,
+   "channels": 1,
+   "programmes": 93,
+   "size_kb": 4,
+   "sec": 0
+  },
+  "ar_tunisia": {
+   "ok": true,
+   "channels": 2,
+   "programmes": 156,
+   "size_kb": 6,
+   "sec": 0
+  },
+  "ar_trt": {
+   "ok": false,
+   "error": "no grab output"
+  },
+  "eg": {
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "ae": {
+   "ok": true,
+   "channels": 806,
+   "programmes": 65485,
+   "size_kb": 1212,
+   "sec": 3
+  },
+  "sa": {
+   "ok": true,
+   "channels": 30,
+   "programmes": 4301,
+   "size_kb": 72,
+   "sec": 0
+  },
+  "bein": {
+   "ok": true,
+   "channels": 78,
+   "programmes": 2520,
+   "size_kb": 30,
+   "sec": 0
+  },
+  "it": {
+   "ok": true,
+   "channels": 151,
+   "programmes": 15198,
+   "size_kb": 1408,
+   "sec": 1
+  },
+  "pl": {
+   "ok": true,
+   "channels": 590,
+   "programmes": 89543,
+   "size_kb": 7713,
+   "sec": 5
+  },
+  "gr": {
+   "ok": true,
+   "channels": 275,
+   "programmes": 20890,
+   "size_kb": 1746,
+   "sec": 1
+  },
+  "fr": {
+   "ok": true,
+   "channels": 392,
+   "programmes": 33872,
+   "size_kb": 2778,
+   "sec": 2
+  },
+  "uk": {
+   "ok": true,
+   "channels": 382,
+   "programmes": 30185,
+   "size_kb": 1311,
+   "sec": 1
+  },
+  "ro": {
+   "ok": true,
+   "channels": 355,
+   "programmes": 34408,
+   "size_kb": 1501,
+   "sec": 1
+  },
+  "ua": {
+   "ok": true,
+   "channels": 1123,
+   "programmes": 69684,
+   "size_kb": 1574,
+   "sec": 2
+  },
+  "rs": {
+   "ok": true,
+   "channels": 688,
+   "programmes": 80298,
+   "size_kb": 6411,
+   "sec": 4
+  },
+  "hr": {
+   "ok": true,
+   "channels": 194,
+   "programmes": 18431,
+   "size_kb": 1315,
+   "sec": 1
+  },
+  "ba": {
+   "ok": true,
+   "channels": 229,
+   "programmes": 19304,
+   "size_kb": 1989,
+   "sec": 1
+  },
+  "al": {
+   "ok": true,
+   "channels": 161,
+   "programmes": 9984,
+   "size_kb": 507,
+   "sec": 0
+  },
+  "bg": {
+   "ok": true,
+   "channels": 58,
+   "programmes": 2319,
+   "size_kb": 151,
+   "sec": 0
+  },
+  "hu": {
+   "ok": true,
+   "channels": 159,
+   "programmes": 14704,
+   "size_kb": 1528,
+   "sec": 1
+  },
+  "il": {
+   "ok": true,
+   "channels": 107,
+   "programmes": 6754,
+   "size_kb": 764,
+   "sec": 0
+  },
+  "oe_egypt1": {
+   "ok": true,
+   "channels": 94,
+   "programmes": 4303,
+   "size_kb": 177,
+   "sec": 2
+  },
+  "oe_egypt2": {
+   "ok": true,
+   "channels": 94,
+   "programmes": 4350,
+   "size_kb": 137,
+   "sec": 2
+  },
+  "oe_uae1": {
+   "ok": true,
+   "channels": 806,
+   "programmes": 49964,
+   "size_kb": 1400,
+   "sec": 5
+  },
+  "oe_uae2": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_uae3": {
+   "ok": true,
+   "channels": 63,
+   "programmes": 4749,
+   "size_kb": 118,
+   "sec": 2
+  },
+  "oe_uae4": {
+   "ok": true,
+   "channels": 63,
+   "programmes": 2796,
+   "size_kb": 70,
+   "sec": 2
+  },
+  "oe_uae5": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_uae6": {
+   "ok": true,
+   "channels": 24,
+   "programmes": 1731,
+   "size_kb": 45,
+   "sec": 1
+  },
+  "oe_uaepremium2": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_uaepremium3": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_qatar1": {
+   "ok": true,
+   "channels": 31,
+   "programmes": 1106,
+   "size_kb": 27,
+   "sec": 1
+  },
+  "oe_qatar2": {
+   "ok": true,
+   "channels": 35,
+   "programmes": 1208,
+   "size_kb": 12,
+   "sec": 1
+  },
+  "oe_qatar3": {
+   "ok": true,
+   "channels": 39,
+   "programmes": 1309,
+   "size_kb": 12,
+   "sec": 1
+  },
+  "oe_qatar4": {
+   "ok": true,
+   "channels": 33,
+   "programmes": 2829,
+   "size_kb": 28,
+   "sec": 1
+  },
+  "oe_qatar5": {
+   "ok": true,
+   "channels": 31,
+   "programmes": 3297,
+   "size_kb": 40,
+   "sec": 2
+  },
+  "oe_qatar6": {
+   "ok": true,
+   "channels": 7,
+   "programmes": 89,
+   "size_kb": 1,
+   "sec": 1
+  },
+  "oe_qatarpremium": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_saudiarabia1": {
+   "ok": true,
+   "channels": 132,
+   "programmes": 4715,
+   "size_kb": 171,
+   "sec": 4
+  },
+  "oe_saudiarabia2": {
+   "ok": true,
+   "channels": 132,
+   "programmes": 4715,
+   "size_kb": 145,
+   "sec": 3
+  },
+  "oe_saudiarabia3": {
+   "ok": true,
+   "channels": 5,
+   "programmes": 420,
+   "size_kb": 16,
+   "sec": 1
+  },
+  "oe_saudiarabia4": {
+   "ok": true,
+   "channels": 5,
+   "programmes": 420,
+   "size_kb": 19,
+   "sec": 1
+  },
+  "oe_arabiapremiumar": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "oe_poland": {
+   "ok": true,
+   "channels": 487,
+   "programmes": 41133,
+   "size_kb": 3958,
+   "sec": 4
+  },
+  "oe_poland1": {
+   "ok": true,
+   "channels": 566,
+   "programmes": 41705,
+   "size_kb": 1955,
+   "sec": 4
+  },
+  "oe_poland2": {
+   "ok": true,
+   "channels": 602,
+   "programmes": 44063,
+   "size_kb": 690,
+   "sec": 3
+  },
+  "oe_polandpremium": {
+   "ok": false,
+   "error": "no element found: line 1, column 0"
+  },
+  "sa1": {
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "aljazeera": {
+   "ok": true,
+   "channels": 1,
+   "programmes": 108,
+   "size_kb": 2,
+   "sec": 0
+  },
+  "de": {
+   "ok": true,
+   "channels": 251,
+   "programmes": 21650,
+   "size_kb": 3119,
+   "sec": 1
+  },
+  "at": {
+   "ok": true,
+   "channels": 136,
+   "programmes": 13745,
+   "size_kb": 2606,
+   "sec": 1
+  },
+  "ch": {
+   "ok": true,
+   "channels": 721,
+   "programmes": 63502,
+   "size_kb": 5350,
+   "sec": 3
+  },
+  "nl": {
+   "ok": true,
+   "channels": 151,
+   "programmes": 16436,
+   "size_kb": 1474,
+   "sec": 1
+  },
+  "be": {
+   "ok": true,
+   "channels": 568,
+   "programmes": 57292,
+   "size_kb": 5850,
+   "sec": 4
+  },
+  "es": {
+   "ok": true,
+   "channels": 232,
+   "programmes": 19501,
+   "size_kb": 2011,
+   "sec": 1
+  },
+  "pt": {
+   "ok": true,
+   "channels": 170,
+   "programmes": 15510,
+   "size_kb": 1389,
+   "sec": 1
+  },
+  "cz": {
+   "ok": true,
+   "channels": 469,
+   "programmes": 25354,
+   "size_kb": 2689,
+   "sec": 1
+  },
+  "sk": {
+   "ok": true,
+   "channels": 160,
+   "programmes": 18005,
+   "size_kb": 1815,
+   "sec": 1
+  },
+  "tr": {
+   "ok": true,
+   "channels": 273,
+   "programmes": 21764,
+   "size_kb": 1686,
+   "sec": 1
+  },
+  "tr2": {
+   "ok": true,
+   "channels": 140,
+   "programmes": 13896,
+   "size_kb": 169,
+   "sec": 0
+  },
+  "dk": {
+   "ok": true,
+   "channels": 135,
+   "programmes": 13431,
+   "size_kb": 1714,
+   "sec": 0
+  },
+  "no": {
+   "ok": true,
+   "channels": 125,
+   "programmes": 9567,
+   "size_kb": 839,
+   "sec": 0
+  },
+  "se": {
+   "ok": true,
+   "channels": 123,
+   "programmes": 13490,
+   "size_kb": 1296,
+   "sec": 1
+  },
+  "fi": {
+   "ok": true,
+   "channels": 98,
+   "programmes": 9956,
+   "size_kb": 1073,
+   "sec": 0
+  },
+  "lt": {
+   "ok": true,
+   "channels": 75,
+   "programmes": 8044,
+   "size_kb": 847,
+   "sec": 0
+  },
+  "lv": {
+   "ok": true,
+   "channels": 99,
+   "programmes": 10500,
+   "size_kb": 769,
+   "sec": 0
+  },
+  "cy": {
+   "ok": true,
+   "channels": 79,
+   "programmes": 9736,
+   "size_kb": 472,
+   "sec": 0
+  },
+  "ie": {
+   "ok": true,
+   "channels": 159,
+   "programmes": 17346,
+   "size_kb": 1206,
+   "sec": 1
+  },
+  "sportklub": {
+   "ok": true,
+   "channels": 16,
+   "programmes": 988,
+   "size_kb": 52,
+   "sec": 0
+  },
+  "crowd_ar": {
+   "ok": false,
+   "error": "not made in this run"
+  },
+  "alkass": {
+   "ok": true,
+   "channels": 8,
+   "programmes": 114,
+   "size_kb": 1,
+   "sec": 0
+  },
+  "rytec_it": {
+   "ok": true,
+   "channels": 131,
+   "programmes": 21101,
+   "size_kb": 1235,
+   "sec": 22
+  },
+  "rytec_it_sm": {
+   "ok": true,
+   "channels": 37,
+   "programmes": 3384,
+   "size_kb": 178,
+   "sec": 16
+  },
+  "rytec_gr": {
+   "ok": true,
+   "channels": 77,
+   "programmes": 8595,
+   "size_kb": 726,
+   "sec": 18
+  },
+  "rytec_ro": {
+   "ok": true,
+   "channels": 80,
+   "programmes": 15466,
+   "size_kb": 746,
+   "sec": 17
+  },
+  "rytec_bg": {
+   "ok": true,
+   "channels": 119,
+   "programmes": 10310,
+   "size_kb": 761,
+   "sec": 18
+  },
+  "rytec_hr": {
+   "ok": true,
+   "channels": 69,
+   "programmes": 9809,
+   "size_kb": 945,
+   "sec": 17
+  },
+  "rytec_hr_x": {
+   "ok": true,
+   "channels": 52,
+   "programmes": 8904,
+   "size_kb": 699,
+   "sec": 17
+  },
+  "rytec_hr_sm": {
+   "ok": true,
+   "channels": 123,
+   "programmes": 6894,
+   "size_kb": 862,
+   "sec": 18
+  },
+  "rytec_rs": {
+   "ok": true,
+   "channels": 65,
+   "programmes": 7871,
+   "size_kb": 609,
+   "sec": 17
+  },
+  "rytec_rs_x": {
+   "ok": true,
+   "channels": 82,
+   "programmes": 11557,
+   "size_kb": 879,
+   "sec": 18
+  },
+  "rytec_si": {
+   "ok": true,
+   "channels": 38,
+   "programmes": 4423,
+   "size_kb": 386,
+   "sec": 16
+  },
+  "rytec_fr": {
+   "ok": true,
+   "channels": 62,
+   "programmes": 8159,
+   "size_kb": 964,
+   "sec": 19
+  },
+  "rytec_news": {
+   "ok": true,
+   "channels": 55,
+   "programmes": 12028,
+   "size_kb": 339,
+   "sec": 17
+  },
+  "osn_ar": {
+   "ok": false,
+   "error": "empty guide"
+  },
+  "art": {
+   "ok": false,
+   "error": "empty guide"
+  },
+  "iptvepg_eg": {
+   "ok": true,
+   "channels": 88,
+   "programmes": 8501,
+   "size_kb": 117,
+   "sec": 0
+  },
+  "iptvepg_sa": {
+   "ok": true,
+   "channels": 138,
+   "programmes": 9234,
+   "size_kb": 40,
+   "sec": 0
+  },
+  "iptvepg_ae": {
+   "ok": true,
+   "channels": 58,
+   "programmes": 4176,
+   "size_kb": 18,
+   "sec": 0
+  },
+  "snrt_site": {
+   "ok": true,
+   "channels": 4,
+   "programmes": 269,
+   "size_kb": 3,
+   "sec": 0
+  },
+  "alwan": {
+   "ok": true,
+   "channels": 1,
+   "programmes": 123,
+   "size_kb": 1,
+   "sec": 0
+  },
+  "mena_unified": {
+   "ok": true,
+   "channels": 35,
+   "programmes": 3993,
+   "size_kb": 85,
+   "sec": 1
+  },
+  "medi1_site": {
+   "ok": true,
+   "channels": 3,
+   "programmes": 102,
+   "size_kb": 4,
+   "sec": 0
+  },
+  "ar_from_eu": {
+   "ok": true,
+   "channels": 78,
+   "programmes": 5298,
+   "size_kb": 189,
+   "sec": 11
+  },
+  "gold": {
+   "ok": true,
+   "channels": 465,
+   "members": 1057,
+   "size_kb": 1108
+  }
+ },
+ "time_fixed_min": {
+  "ar_elcinema": 300,
+  "ar_rotana": 180,
+  "ae": 0,
+  "bein": -120,
+  "oe_egypt1": 120,
+  "oe_uae1": 0,
+  "oe_qatar2": -180,
+  "oe_qatar3": -180,
+  "oe_qatar4": -180
+ },
+ "eu_time_fixed": {
+  "it": 1,
+  "pl": 2,
+  "fr": 7,
+  "ro": 14,
+  "ua": 3,
+  "rs": 175,
+  "hr": 3,
+  "ba": 2,
+  "al": 1,
+  "hu": 2,
+  "oe_poland": 1,
+  "de": 2,
+  "at": 2,
+  "ch": 5,
+  "nl": 1,
+  "be": 2,
+  "es": 1,
+  "pt": 6,
+  "cz": 6,
+  "sk": 1,
+  "tr": 5,
+  "tr2": 2,
+  "se": 1,
+  "fi": 1,
+  "lt": 20,
+  "lv": 3,
+  "cy": 1,
+  "ie": 1,
+  "rytec_ro": 1,
+  "rytec_hr": 1,
+  "rytec_hr_x": 2,
+  "rytec_hr_sm": 1,
+  "rytec_rs": 1,
+  "rytec_rs_x": 3,
+  "rytec_news": 1,
+  "ar_from_eu": 3
+ },
+ "copied_schedules_removed": {
+  "oe_qatar4": [
+   "Nat geo hd.qa"
+  ],
+  "oe_qatar1": [
+   "beIN SPORTS MAX 1.qa",
+   "beIN SPORTS MAX 2.qa",
+   "beIN SPORTS MAX 3.qa",
+   "beIN SPORTS MAX 4.qa",
+   "beIN SPORTS MAX 5.qa",
+   "beIN SPORTS MAX 6.qa",
+   "beIN SPORTS XTRA 3.qa",
+   "beIN SPORTS XTRA 4.qa",
+   "beIN SPORTS XTRA 5.qa",
+   "beIN SPORTS XTRA 6.qa",
+   "beIN SPORTS XTRA 7.qa",
+   "beIN SPORTS XTRA 8.qa",
+   "beIN SPORTS XTRA 9.qa"
+  ],
+  "ae": [
+   "ADM.R3.ae",
+   "ADM.R4.ae",
+   "AL-Bernameg.AL-moussekey.ae",
+   "AL.Kahera.Al.Kobra.ae",
+   "AL.RASHEED.RADIO.ae",
+   "AL.Sharg.Al.Awsat.ae",
+   "ALWadi.ALGaded.ae",
+   "Adala.TV.HD.ae",
+   "Aden.Almustakillah.HD.ae",
+   "Aden.TV.ae",
+   "Afaq.TV.ae",
+   "Aghapy.TV.ae",
+   "Ahadu.TV.ae",
+   "Ajman.TV.HD.ae",
+   "Al.24.News.ae",
+   "Al.Aghani.ae",
+   "Al.Ahly.TV.HD.ae",
+   "Al.Ahvaz.TV.ae",
+   "Al.Amal.ae",
+   "Al.Anbar.ae",
+   "Al.Anwar.TV.2.ae",
+   "Al.Anwar.TV.ae",
+   "Al.Aqila.TV.ae",
+   "Al.Arabiya.Business.ae",
+   "Al.Arabiya.FM.ae",
+   "Al.Araby.2.HD.ae",
+   "Al.Araby.HD.ae",
+   "Al.Askandria.5.ae",
+   "Al.Bachaeer.Radio.ae",
+   "Al.Baghdadia.Now.ae",
+   "Al.Bernameg.Al.Aam.ae",
+   "Al.Bernameg.Al.Oropi.ae",
+   "Al.Dawaar.ae",
+   "Al.Dawla.TV.ae",
+   "Al.Delta.6.ae",
+   "Al.Djazair.N°1.ae",
+   "Al.Eshraq.TV.ae",
+   "Al.Fallujah.TV.ae",
+   "Al.Forat.ae",
+   "Al.Ghad.ae",
+   "Al.Haqeqa.Al.Dawliah.(Fact.Int'l).ae",
+   "Al.Hawyah.ae",
+   "Al.Hayah.2.ae",
+   "Al.Hayah.HD.ae",
+   "Al.Hayat.ae",
+   "Al.Hiwar.TV.HD.ae",
+   "Al.Horreya.TV.ae",
+   "Al.Iman.TV.ae",
+   "Al.Iraqiya.HD.ae",
+   "Al.Iraqiya.Kurd.ae"
+  ],
+  "oe_uae1": [
+   "ADM.R3.ae",
+   "ADM.R4.ae",
+   "AL-Bernameg.AL-moussekey.ae",
+   "AL.Kahera.Al.Kobra.ae",
+   "AL.RASHEED.RADIO.ae",
+   "AL.Sharg.Al.Awsat.ae",
+   "ALWadi.ALGaded.ae",
+   "Adala.TV.HD.ae",
+   "Aden.Almustakillah.HD.ae",
+   "Aden.TV.ae",
+   "Afaq.TV.ae",
+   "Aghapy.TV.ae",
+   "Ahadu.TV.ae",
+   "Ajman.TV.HD.ae",
+   "Al.24.News.ae",
+   "Al.Aghani.ae",
+   "Al.Ahly.TV.HD.ae",
+   "Al.Ahvaz.TV.ae",
+   "Al.Amal.ae",
+   "Al.Anbar.ae",
+   "Al.Anwar.TV.2.ae",
+   "Al.Anwar.TV.ae",
+   "Al.Aqila.TV.ae",
+   "Al.Arabiya.Business.ae",
+   "Al.Arabiya.FM.ae",
+   "Al.Araby.2.HD.ae",
+   "Al.Araby.HD.ae",
+   "Al.Askandria.5.ae",
+   "Al.Bachaeer.Radio.ae",
+   "Al.Baghdadia.Now.ae",
+   "Al.Bernameg.Al.Aam.ae",
+   "Al.Bernameg.Al.Oropi.ae",
+   "Al.Dawaar.ae",
+   "Al.Dawla.TV.ae",
+   "Al.Delta.6.ae",
+   "Al.Djazair.N°1.ae",
+   "Al.Eshraq.TV.ae",
+   "Al.Fallujah.TV.ae",
+   "Al.Forat.ae",
+   "Al.Ghad.ae",
+   "Al.Haqeqa.Al.Dawliah.(Fact.Int'l).ae",
+   "Al.Hawyah.ae",
+   "Al.Hayah.2.ae",
+   "Al.Hayah.HD.ae",
+   "Al.Hayat.ae",
+   "Al.Hiwar.TV.HD.ae",
+   "Al.Horreya.TV.ae",
+   "Al.Iman.TV.ae",
+   "Al.Iraqiya.HD.ae",
+   "Al.Iraqiya.Kurd.ae"
+  ],
+  "oe_uae3": [
+   "1 أبوظبي الرياضية.ae",
+   "M80 موسى.ae",
+   "أبوظبي كلاسيك إف إم.ae",
+   "إذاعة أبوظبي إف إم.ae",
+   "إذاعة الإمارات إف إم.ae",
+   "برنامج نادي الحيوانات الأليفة التلفزيوني.ae",
+   "ذاتس روك.ae",
+   "راديو 1.ae",
+   "راديو 2.ae",
+   "زي أفلام - مباشر.ae",
+   "زي ألوان - البث المباشر.ae",
+   "ستار إف إم.ae",
+   "سي جي تي إن.ae",
+   "سي جي تي ان تشاينا ترافل.ae",
+   "سي جي تي ان ديسكفرينغ تشاينا.ae",
+   "فيفا+.ae",
+   "قناة أبوظبي.ae",
+   "قناة القرآن الكريم.ae",
+   "قناة ماجد.ae",
+   "كارتون شانل.ae",
+   "كاريم نيسارام-مباشر.ae",
+   "كدك إف إم.ae",
+   "ناشيونال جيوغرافيك أبوظبي.ae"
+  ],
+  "ar_from_eu": [
+   "AL.HEKAYAT.1.fr",
+   "AL.HEKAYAT.2.fr",
+   "Al.Jazeera.Intl..HD.it",
+   "Rotana.Aflam+.fr",
+   "Rotana.Cinéma+.FR.fr",
+   "Rotana.Comedy.fr"
+  ],
+  "oe_uae4": [
+   "Abu Dhabi Classic FM.ae",
+   "Abu Dhabi FM.ae",
+   "Abu Dhabi Sports 1.ae",
+   "Abu Dhabi TV.ae",
+   "Al Emarat TV.ae",
+   "Asianet Cinema.ae",
+   "CGTN China Travel.ae",
+   "CGTN Discovering China.ae",
+   "Emarat FM.ae",
+   "FIFA+ Live.ae",
+   "Geo TV.ae",
+   "KADAK FM.ae",
+   "Kartoon Channel! - Live.ae",
+   "Karyam Nissaram - Live.ae",
+   "M80 Moosa.ae",
+   "Majid TV.ae",
+   "National Geographic Abu Dhabi.ae",
+   "Pet Club TV.ae",
+   "Quran Kareem.ae",
+   "Radio 1.ae",
+   "Radio 2.ae",
+   "Star FM.ae",
+   "That's Rock.ae",
+   "Zee Aflam - Live.ae",
+   "Zee Alwan.ae",
+   "Zee TV HD.ae"
+  ],
+  "bein": [
+   "NEWS_DIGITAL_Mono_AR.bein",
+   "NEWS_DIGITAL_Mono_EN.bein",
+   "NEW_beIN-SPORTS-MAX-05_AR.bein",
+   "NEW_beIN-SPORTS-MAX-06_AR.bein",
+   "beIN_SPORTS7_DIGITAL_Mono_AR.bein",
+   "beIN_SPORTS7_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX1_DIGITAL_Mono_AR.bein",
+   "beIN_SPORTS_MAX1_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX2_DIGITAL_Mono_AR.bein",
+   "beIN_SPORTS_MAX2_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX3_DIGITAL_Mono_AR.bein",
+   "beIN_SPORTS_MAX3_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX4_DIGITAL_Mono_AR.bein",
+   "beIN_SPORTS_MAX4_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX5_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_MAX6_DIGITAL_Mono_EN.bein",
+   "beIN_SPORTS_XTRA1_Digital_Mono_AR.bein",
+   "beIN_SPORTS_XTRA1_Digital_Mono_EN.bein",
+   "beIN_SPORTS_XTRA2_Digital_Mono_AR.bein",
+   "beIN_SPORTS_XTRA2_Digital_Mono_EN.bein",
+   "beIN_SPORTS_XTRA_04_bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_04_bein.com_EN.bein",
+   "beIN_SPORTS_XTRA_05_bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_05_bein.com_EN.bein",
+   "beIN_SPORTS_XTRA_06_bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_06_bein.com_EN.bein",
+   "beIN_SPORTS_XTRA_07_bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_07_bein.com_EN.bein",
+   "beIN_SPORTS_XTRA_08_Bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_08_Bein.com_EN.bein",
+   "beIN_SPORTS_XTRA_Digital_09_Bein.com_AR.bein",
+   "beIN_SPORTS_XTRA_Digital_09_Bein.com_EN.bein",
+   "logos-_beINSPORTS9_AR.bein",
+   "logos-_beINSPORTS9_EN.bein",
+   "logos-_beINSPORTSXTRA3_AR.bein",
+   "logos-_beINSPORTSXTRA3_EN.bein"
+  ],
+  "oe_egypt1": [
+   "أو إس إن شو كايس.eg",
+   "أو إس إن فاميلي موفيز.eg",
+   "أو إس إن كرايم.eg",
+   "أو إس إن كوميدي.eg",
+   "أو إس إن موفيز أكشن.eg",
+   "أو إس إن موفيز بريميير.eg",
+   "أو إس إن موفيز هوليوود.eg",
+   "أو إس إن وان.eg",
+   "أو إس إن ياهلا بالعربي.eg",
+   "إل بي سي آي.eg",
+   "إم بي سي ماكس.eg",
+   "ال دي سي.eg",
+   "بي إن سيريس إتش دي 2.eg",
+   "بي إن سيريس.eg",
+   "بي إن موفيز أكشن.eg",
+   "بي إن موفيز بريمير.eg",
+   "بي إن موفيز دراما.eg",
+   "بي إن موفيز فاميلي.eg",
+   "ستار أكشن.eg",
+   "ستار موفيز.eg",
+   "ستار ورلد.eg",
+   "نتورك بالعربية.eg"
+  ],
+  "oe_egypt2": [
+   "BEIN MOVIES ACTION.eg",
+   "BEIN MOVIES DRAMA.eg",
+   "BEIN MOVIES FAMILY.eg",
+   "BEIN MOVIES PREMIERE.eg",
+   "BeIn Series HD 1.eg",
+   "LBCI.eg",
+   "LDC.eg",
+   "MBC MAX.eg",
+   "Network Arabic.eg",
+   "OSN TV Comedy.eg",
+   "OSN TV Crime.eg",
+   "OSN TV Movies Action.eg",
+   "OSN TV Movies Family.eg",
+   "OSN TV Movies Hollywood.eg",
+   "OSN TV Movies Premiere.eg",
+   "OSN TV One.eg",
+   "OSN TV Showcase.eg",
+   "OSN TV Yahala Bil Arabi.eg",
+   "Star Action.eg",
+   "Star Movies.eg",
+   "Star World.eg",
+   "beIN Series HD 2.eg"
+  ],
+  "oe_qatar2": [
+   "2023 Alkass 1.qa",
+   "2023 Alkass 2.qa",
+   "2023 Alkass 3.qa",
+   "2023 Alkass 4.qa",
+   "NBA DIGITAL.qa",
+   "beIN SPORTS XTRA 04 bein.com.qa",
+   "beIN SPORTS XTRA 05 bein.com.qa",
+   "beIN SPORTS XTRA 06 bein.com.qa",
+   "beIN SPORTS XTRA1 Digital.qa",
+   "beIN SPORTS XTRA2 Digital.qa",
+   "beINSPORTSXTRA3.qa",
+   "bein.com-07.qa",
+   "bein.com-08.qa"
+  ],
+  "oe_qatar3": [
+   "AFC 4.qa",
+   "AFC 5.qa",
+   "afc-6 8-copy.qa",
+   "beIN SPORTS MAX1 DIGITAL.qa",
+   "beIN SPORTS MAX2 DIGITAL.qa",
+   "beIN SPORTS MAX3 DIGITAL.qa",
+   "beIN SPORTS MAX4 DIGITAL.qa",
+   "beIN SPORTS MAX5 DIGITAL.qa",
+   "beINSPORTSXTRA3.qa",
+   "bein.com-05.qa",
+   "bein.com-06.qa",
+   "bein.com-07.qa",
+   "bein.com-08.qa"
+  ]
+ }
+}

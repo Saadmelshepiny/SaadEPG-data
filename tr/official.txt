@@ -1,0 +1,26 @@
+ar_lbci      96 programmes
+ar_tunisia   156 programmes
+[SaadEPG] TRT Arabi: HTTP Error 403: Forbidden
+ar_trt       0 programmes
+sat.tv merged: 7/8 West 0 channels (0 Arabic named in English too), 0 programmes | Hot Bird 0 channels, 0 programmes
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:247: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).date()
+alkass: 8 channels with programmes, 141 programmes
+art ART Aflam 1: 0 films
+art ART Aflam 2: 0 films
+art: 0 programmes
+snrt Athaqafia: 55 programmes
+snrt Assadissa: 155 programmes
+snrt Al Aoula Laayoune: 16 programmes
+snrt Tamazight: 258 programmes
+snrt Arryadia: 0 programmes
+snrt: 484 programmes
+medi1 Medi1 TV Arabic: 48 programmes
+medi1 Medi1 TV Maghreb: 21 programmes
+medi1 Medi1 TV Afrique: 33 programmes
+medi1: 102 programmes
+crowd: 0 comments, 0 complete uploads, 0 old comments deleted
+crowd: 0 links by hand (0 uploads with links)
+crowd: 0 channels without a guide sent what they aired
+crowd: 0 Arabic channels from the receiver's satellite guide
+picons: 1205 logos of 2026-11-30 kept
