@@ -1,0 +1,1023 @@
+== translate cs+sk | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: cs+sk, budget 3000s, python 3.12.16
+it                0 titles for cs+sk
+pl                0 titles for cs+sk
+gr                0 titles for cs+sk
+fr                0 titles for cs+sk
+ro                0 titles for cs+sk
+ua                0 titles for cs+sk
+rs                0 titles for cs+sk
+hr                0 titles for cs+sk
+ba                0 titles for cs+sk
+al                0 titles for cs+sk
+bg                0 titles for cs+sk
+hu                0 titles for cs+sk
+il                0 titles for cs+sk
+oe_poland         0 titles for cs+sk
+de                0 titles for cs+sk
+at                0 titles for cs+sk
+ch              149 titles for cs+sk
+nl                0 titles for cs+sk
+be              168 titles for cs+sk
+es                0 titles for cs+sk
+pt                0 titles for cs+sk
+cz            95102 titles for cs+sk
+sk            16565 titles for cs+sk
+skcz_kozmali 121618 titles for cs+sk
+tr                0 titles for cs+sk
+tr2               0 titles for cs+sk
+dk                0 titles for cs+sk
+no                0 titles for cs+sk
+se                0 titles for cs+sk
+fi                0 titles for cs+sk
+lt                0 titles for cs+sk
+lv                0 titles for cs+sk
+cy                0 titles for cs+sk
+sportklub         0 titles for cs+sk
+rytec_it          0 titles for cs+sk
+rytec_it_sm       0 titles for cs+sk
+rytec_gr          0 titles for cs+sk
+rytec_ro          0 titles for cs+sk
+rytec_bg          0 titles for cs+sk
+rytec_hr          0 titles for cs+sk
+rytec_hr_x        0 titles for cs+sk
+rytec_hr_sm      74 titles for cs+sk
+rytec_rs          0 titles for cs+sk
+rytec_rs_x        0 titles for cs+sk
+rytec_si          0 titles for cs+sk
+rytec_fr          0 titles for cs+sk
+iptvepg_pl        0 titles for cs+sk
+iptvepg_ro        0 titles for cs+sk
+iptvepg_hu        0 titles for cs+sk
+iptvepg_it        0 titles for cs+sk
+iptvepg_gr        0 titles for cs+sk
+iptvepg_tr        0 titles for cs+sk
+iptvepg_il        0 titles for cs+sk
+iptvepg_hr        0 titles for cs+sk
+iptvepg_rs        0 titles for cs+sk
+iptvepg_bg        0 titles for cs+sk
+ro2               0 titles for cs+sk
+tr_digiturk       0 titles for cs+sk
+hr_sigicro        0 titles for cs+sk
+balkan_crypto      0 titles for cs+sk
+tr_akkurt         0 titles for cs+sk
+tr_openepg        0 titles for cs+sk
+al_ilias          0 titles for cs+sk
+gr_ilias          0 titles for cs+sk
+[cs] titles/categories: 24296 known, 15 new | descriptions (36h): 136 new
+[cs] model ready (bpe)
+[cs] +139 translated, dictionary 193006, programmes covered 99%, 254s
+[sk] titles/categories: 5543 known, 1 new | descriptions (36h): 15 new
+[sk] model ready (spm)
+[sk] +10 translated, dictionary 71594, programmes covered 99%, 259s
+== translate de | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: de, budget 3000s, python 3.12.16
+it                0 titles for de
+pl                0 titles for de
+gr                0 titles for de
+fr                0 titles for de
+ro                0 titles for de
+ua                0 titles for de
+rs                0 titles for de
+hr                0 titles for de
+ba                0 titles for de
+al                0 titles for de
+bg                0 titles for de
+hu                0 titles for de
+il                0 titles for de
+oe_poland         0 titles for de
+de            20587 titles for de
+at            12758 titles for de
+ch            24576 titles for de
+nl                0 titles for de
+be            10832 titles for de
+es                0 titles for de
+pt                0 titles for de
+cz                0 titles for de
+sk                0 titles for de
+skcz_kozmali      0 titles for de
+tr                0 titles for de
+tr2               0 titles for de
+dk                0 titles for de
+no                0 titles for de
+se              272 titles for de
+fi                0 titles for de
+lt                0 titles for de
+lv                0 titles for de
+cy                0 titles for de
+sportklub         0 titles for de
+rytec_it       7867 titles for de
+rytec_it_sm     226 titles for de
+rytec_gr          0 titles for de
+rytec_ro        164 titles for de
+rytec_bg        178 titles for de
+rytec_hr          0 titles for de
+rytec_hr_x        0 titles for de
+rytec_hr_sm       0 titles for de
+rytec_rs        204 titles for de
+rytec_rs_x      214 titles for de
+rytec_si          0 titles for de
+rytec_fr       2077 titles for de
+iptvepg_pl        0 titles for de
+iptvepg_ro        0 titles for de
+iptvepg_hu        0 titles for de
+iptvepg_it        0 titles for de
+iptvepg_gr        0 titles for de
+iptvepg_tr        0 titles for de
+iptvepg_il        0 titles for de
+iptvepg_hr        0 titles for de
+iptvepg_rs        0 titles for de
+iptvepg_bg        0 titles for de
+ro2               0 titles for de
+tr_digiturk       0 titles for de
+hr_sigicro        0 titles for de
+balkan_crypto      0 titles for de
+tr_akkurt         0 titles for de
+tr_openepg        0 titles for de
+al_ilias          0 titles for de
+gr_ilias          0 titles for de
+[de] titles/categories: 12588 known, 3 new | descriptions (36h): 87 new
+[de] model ready (spm)
+[de] +80 translated, dictionary 260000, programmes covered 99%, 299s
+== translate el+bg | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: el+bg, budget 3000s, python 3.12.16
+it                0 titles for el+bg
+pl                0 titles for el+bg
+gr            20202 titles for el+bg
+fr                0 titles for el+bg
+ro                0 titles for el+bg
+ua                0 titles for el+bg
+rs                0 titles for el+bg
+hr                0 titles for el+bg
+ba                0 titles for el+bg
+al                0 titles for el+bg
+bg             2242 titles for el+bg
+hu                0 titles for el+bg
+il                0 titles for el+bg
+oe_poland         0 titles for el+bg
+de                0 titles for el+bg
+at                0 titles for el+bg
+ch              115 titles for el+bg
+nl                0 titles for el+bg
+be               93 titles for el+bg
+es                0 titles for el+bg
+pt                0 titles for el+bg
+cz                0 titles for el+bg
+sk                0 titles for el+bg
+skcz_kozmali      0 titles for el+bg
+tr                0 titles for el+bg
+tr2               0 titles for el+bg
+dk                0 titles for el+bg
+no                0 titles for el+bg
+se                0 titles for el+bg
+fi                0 titles for el+bg
+lt                0 titles for el+bg
+lv                0 titles for el+bg
+cy             9207 titles for el+bg
+sportklub         0 titles for el+bg
+rytec_it          0 titles for el+bg
+rytec_it_sm       0 titles for el+bg
+rytec_gr       5337 titles for el+bg
+rytec_ro          0 titles for el+bg
+rytec_bg       5924 titles for el+bg
+rytec_hr        584 titles for el+bg
+rytec_hr_x        0 titles for el+bg
+rytec_hr_sm       0 titles for el+bg
+rytec_rs          0 titles for el+bg
+rytec_rs_x        0 titles for el+bg
+rytec_si          0 titles for el+bg
+rytec_fr          0 titles for el+bg
+iptvepg_pl        0 titles for el+bg
+iptvepg_ro        0 titles for el+bg
+iptvepg_hu        0 titles for el+bg
+iptvepg_it        0 titles for el+bg
+iptvepg_gr    12457 titles for el+bg
+iptvepg_tr        0 titles for el+bg
+iptvepg_il        0 titles for el+bg
+iptvepg_hr        0 titles for el+bg
+iptvepg_rs        0 titles for el+bg
+iptvepg_bg    12224 titles for el+bg
+ro2               0 titles for el+bg
+tr_digiturk       0 titles for el+bg
+hr_sigicro        0 titles for el+bg
+balkan_crypto      0 titles for el+bg
+tr_akkurt         0 titles for el+bg
+tr_openepg        0 titles for el+bg
+al_ilias          0 titles for el+bg
+gr_ilias      12092 titles for el+bg
+[el] titles/categories: 8516 known, 5 new | descriptions (36h): 72 new
+[el] model ready (spm)
+[el] +75 translated, dictionary 97239, programmes covered 100%, 273s
+[bg] titles/categories: 5333 known, 6 new | descriptions (36h): 30 new
+[bg] model ready (spm)
+[bg] +13 translated, dictionary 77434, programmes covered 99%, 281s
+== translate es+pt | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: es+pt, budget 3000s, python 3.12.16
+it                0 titles for es+pt
+pl                0 titles for es+pt
+gr                0 titles for es+pt
+fr                0 titles for es+pt
+ro                0 titles for es+pt
+ua                0 titles for es+pt
+rs                0 titles for es+pt
+hr                0 titles for es+pt
+ba                0 titles for es+pt
+al                0 titles for es+pt
+bg                0 titles for es+pt
+hu                0 titles for es+pt
+il                0 titles for es+pt
+oe_poland         0 titles for es+pt
+de                8 titles for es+pt
+at                0 titles for es+pt
+ch             1318 titles for es+pt
+nl                0 titles for es+pt
+be              606 titles for es+pt
+es            17552 titles for es+pt
+pt            14182 titles for es+pt
+cz                0 titles for es+pt
+sk                0 titles for es+pt
+skcz_kozmali      0 titles for es+pt
+tr                0 titles for es+pt
+tr2               0 titles for es+pt
+dk                0 titles for es+pt
+no                0 titles for es+pt
+se              346 titles for es+pt
+fi                0 titles for es+pt
+lt                0 titles for es+pt
+lv                0 titles for es+pt
+cy                0 titles for es+pt
+sportklub         0 titles for es+pt
+rytec_it          0 titles for es+pt
+rytec_it_sm       0 titles for es+pt
+rytec_gr          0 titles for es+pt
+rytec_ro          0 titles for es+pt
+rytec_bg          0 titles for es+pt
+rytec_hr          0 titles for es+pt
+rytec_hr_x        0 titles for es+pt
+rytec_hr_sm       0 titles for es+pt
+rytec_rs          0 titles for es+pt
+rytec_rs_x        0 titles for es+pt
+rytec_si          0 titles for es+pt
+rytec_fr        304 titles for es+pt
+iptvepg_pl        0 titles for es+pt
+iptvepg_ro        0 titles for es+pt
+iptvepg_hu        0 titles for es+pt
+iptvepg_it        0 titles for es+pt
+iptvepg_gr        0 titles for es+pt
+iptvepg_tr        0 titles for es+pt
+iptvepg_il        0 titles for es+pt
+iptvepg_hr        0 titles for es+pt
+iptvepg_rs        0 titles for es+pt
+iptvepg_bg        0 titles for es+pt
+ro2               0 titles for es+pt
+tr_digiturk       0 titles for es+pt
+hr_sigicro        0 titles for es+pt
+balkan_crypto      0 titles for es+pt
+tr_akkurt         0 titles for es+pt
+tr_openepg        0 titles for es+pt
+al_ilias          0 titles for es+pt
+gr_ilias          0 titles for es+pt
+[es] titles/categories: 5676 known, 1 new | descriptions (36h): 27 new
+[es] model ready (bpe)
+[es] +25 translated, dictionary 80952, programmes covered 99%, 252s
+[pt] titles/categories: 4404 known, 0 new | descriptions (36h): 23 new
+[pt] model ready (spm)
+[pt] +22 translated, dictionary 63366, programmes covered 100%, 256s
+== translate he+tr | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: he+tr, budget 3000s, python 3.12.16
+it                0 titles for he+tr
+pl                0 titles for he+tr
+gr                0 titles for he+tr
+fr                0 titles for he+tr
+ro                0 titles for he+tr
+ua                0 titles for he+tr
+rs                0 titles for he+tr
+hr                0 titles for he+tr
+ba                0 titles for he+tr
+al                0 titles for he+tr
+bg                0 titles for he+tr
+hu                0 titles for he+tr
+il             9639 titles for he+tr
+oe_poland         0 titles for he+tr
+de                0 titles for he+tr
+at                0 titles for he+tr
+ch              826 titles for he+tr
+nl                0 titles for he+tr
+be              107 titles for he+tr
+es                0 titles for he+tr
+pt                0 titles for he+tr
+cz                0 titles for he+tr
+sk                0 titles for he+tr
+skcz_kozmali      0 titles for he+tr
+tr            20183 titles for he+tr
+tr2           12876 titles for he+tr
+dk                0 titles for he+tr
+no                0 titles for he+tr
+se               49 titles for he+tr
+fi                0 titles for he+tr
+lt                0 titles for he+tr
+lv                0 titles for he+tr
+cy                0 titles for he+tr
+sportklub         0 titles for he+tr
+rytec_it          0 titles for he+tr
+rytec_it_sm       0 titles for he+tr
+rytec_gr          0 titles for he+tr
+rytec_ro          0 titles for he+tr
+rytec_bg          0 titles for he+tr
+rytec_hr          0 titles for he+tr
+rytec_hr_x        0 titles for he+tr
+rytec_hr_sm       0 titles for he+tr
+rytec_rs          0 titles for he+tr
+rytec_rs_x        0 titles for he+tr
+rytec_si          0 titles for he+tr
+rytec_fr          0 titles for he+tr
+iptvepg_pl        0 titles for he+tr
+iptvepg_ro        0 titles for he+tr
+iptvepg_hu        0 titles for he+tr
+iptvepg_it        0 titles for he+tr
+iptvepg_gr        0 titles for he+tr
+iptvepg_tr    17795 titles for he+tr
+iptvepg_il    22390 titles for he+tr
+iptvepg_hr        0 titles for he+tr
+iptvepg_rs        0 titles for he+tr
+iptvepg_bg        0 titles for he+tr
+ro2               0 titles for he+tr
+tr_digiturk   28047 titles for he+tr
+hr_sigicro        0 titles for he+tr
+balkan_crypto      0 titles for he+tr
+tr_akkurt      1899 titles for he+tr
+tr_openepg    15828 titles for he+tr
+al_ilias          0 titles for he+tr
+gr_ilias          0 titles for he+tr
+[he] titles/categories: 10178 known, 47 new | descriptions (36h): 1859 new
+[he] model ready (spm)
+[he] +46 translated, dictionary 62382, programmes covered 99%, 516s
+[tr] titles/categories: 6966 known, 4 new | descriptions (36h): 37 new
+[tr] model ready (spm)
+[tr] +24 translated, dictionary 47832, programmes covered 99%, 525s
+== translate it+fr | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: it+fr, budget 3000s, python 3.12.16
+it            14158 titles for it+fr
+pl                0 titles for it+fr
+gr                0 titles for it+fr
+fr            33279 titles for it+fr
+ro                0 titles for it+fr
+ua                0 titles for it+fr
+rs                0 titles for it+fr
+hr                0 titles for it+fr
+ba                0 titles for it+fr
+al                0 titles for it+fr
+bg                0 titles for it+fr
+hu                0 titles for it+fr
+il                0 titles for it+fr
+oe_poland         0 titles for it+fr
+de                1 titles for it+fr
+at                0 titles for it+fr
+ch            21965 titles for it+fr
+nl                0 titles for it+fr
+be            16399 titles for it+fr
+es                0 titles for it+fr
+pt                0 titles for it+fr
+cz                0 titles for it+fr
+sk                0 titles for it+fr
+skcz_kozmali      0 titles for it+fr
+tr                0 titles for it+fr
+tr2               0 titles for it+fr
+dk                0 titles for it+fr
+no                0 titles for it+fr
+se              659 titles for it+fr
+fi                0 titles for it+fr
+lt                0 titles for it+fr
+lv                0 titles for it+fr
+cy                0 titles for it+fr
+sportklub         0 titles for it+fr
+rytec_it      11944 titles for it+fr
+rytec_it_sm    3174 titles for it+fr
+rytec_gr          0 titles for it+fr
+rytec_ro          0 titles for it+fr
+rytec_bg          0 titles for it+fr
+rytec_hr          0 titles for it+fr
+rytec_hr_x        0 titles for it+fr
+rytec_hr_sm       0 titles for it+fr
+rytec_rs          0 titles for it+fr
+rytec_rs_x        0 titles for it+fr
+rytec_si          0 titles for it+fr
+rytec_fr       5783 titles for it+fr
+iptvepg_pl        0 titles for it+fr
+iptvepg_ro        0 titles for it+fr
+iptvepg_hu        0 titles for it+fr
+iptvepg_it    23965 titles for it+fr
+iptvepg_gr        0 titles for it+fr
+iptvepg_tr        0 titles for it+fr
+iptvepg_il        0 titles for it+fr
+iptvepg_hr        0 titles for it+fr
+iptvepg_rs        0 titles for it+fr
+iptvepg_bg        0 titles for it+fr
+ro2               0 titles for it+fr
+tr_digiturk       0 titles for it+fr
+hr_sigicro        0 titles for it+fr
+balkan_crypto      0 titles for it+fr
+tr_akkurt         0 titles for it+fr
+tr_openepg        0 titles for it+fr
+al_ilias          0 titles for it+fr
+gr_ilias          0 titles for it+fr
+[it] titles/categories: 8003 known, 8 new | descriptions (36h): 30 new
+[it] model ready (spm)
+[it] +32 translated, dictionary 143125, programmes covered 99%, 263s
+[fr] titles/categories: 9897 known, 2 new | descriptions (36h): 68 new
+[fr] model ready (spm)
+[fr] +68 translated, dictionary 200723, programmes covered 100%, 277s
+== translate lt+lv | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: lt+lv, budget 3000s, python 3.12.16
+it                0 titles for lt+lv
+pl                0 titles for lt+lv
+gr                0 titles for lt+lv
+fr                0 titles for lt+lv
+ro                0 titles for lt+lv
+ua                0 titles for lt+lv
+rs                0 titles for lt+lv
+hr                0 titles for lt+lv
+ba                0 titles for lt+lv
+al                0 titles for lt+lv
+bg                0 titles for lt+lv
+hu                0 titles for lt+lv
+il                0 titles for lt+lv
+oe_poland         0 titles for lt+lv
+de                0 titles for lt+lv
+at                0 titles for lt+lv
+ch                0 titles for lt+lv
+nl                0 titles for lt+lv
+be                0 titles for lt+lv
+es                0 titles for lt+lv
+pt                0 titles for lt+lv
+cz                0 titles for lt+lv
+sk                0 titles for lt+lv
+skcz_kozmali      0 titles for lt+lv
+tr                0 titles for lt+lv
+tr2               0 titles for lt+lv
+dk                0 titles for lt+lv
+no                0 titles for lt+lv
+se                0 titles for lt+lv
+fi                0 titles for lt+lv
+lt             7660 titles for lt+lv
+lv             9865 titles for lt+lv
+cy                0 titles for lt+lv
+sportklub         0 titles for lt+lv
+rytec_it          0 titles for lt+lv
+rytec_it_sm       0 titles for lt+lv
+rytec_gr          0 titles for lt+lv
+rytec_ro          0 titles for lt+lv
+rytec_bg          0 titles for lt+lv
+rytec_hr          0 titles for lt+lv
+rytec_hr_x        0 titles for lt+lv
+rytec_hr_sm       0 titles for lt+lv
+rytec_rs          0 titles for lt+lv
+rytec_rs_x        0 titles for lt+lv
+rytec_si          0 titles for lt+lv
+rytec_fr          0 titles for lt+lv
+iptvepg_pl        0 titles for lt+lv
+iptvepg_ro        0 titles for lt+lv
+iptvepg_hu        0 titles for lt+lv
+iptvepg_it        0 titles for lt+lv
+iptvepg_gr        0 titles for lt+lv
+iptvepg_tr        0 titles for lt+lv
+iptvepg_il        0 titles for lt+lv
+iptvepg_hr        0 titles for lt+lv
+iptvepg_rs        0 titles for lt+lv
+iptvepg_bg        0 titles for lt+lv
+ro2               0 titles for lt+lv
+tr_digiturk       0 titles for lt+lv
+hr_sigicro        0 titles for lt+lv
+balkan_crypto      0 titles for lt+lv
+tr_akkurt         0 titles for lt+lv
+tr_openepg        0 titles for lt+lv
+al_ilias          0 titles for lt+lv
+gr_ilias          0 titles for lt+lv
+[lt] titles/categories: 1789 known, 0 new | descriptions (36h): 4 new
+[lt] model ready (bpe)
+[lt] +3 translated, dictionary 17897, programmes covered 100%, 259s
+[lv] titles/categories: 4389 known, 0 new | descriptions (36h): 7 new
+[lv] model ready (spm)
+[lv] +7 translated, dictionary 53828, programmes covered 100%, 262s
+== translate nb+sv+fi | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: nb+sv+fi, budget 3000s, python 3.12.16
+it                0 titles for nb+sv+fi
+pl                0 titles for nb+sv+fi
+gr                0 titles for nb+sv+fi
+fr                0 titles for nb+sv+fi
+ro                0 titles for nb+sv+fi
+ua                0 titles for nb+sv+fi
+rs                0 titles for nb+sv+fi
+hr                0 titles for nb+sv+fi
+ba                0 titles for nb+sv+fi
+al                0 titles for nb+sv+fi
+bg                0 titles for nb+sv+fi
+hu                0 titles for nb+sv+fi
+il                0 titles for nb+sv+fi
+oe_poland         0 titles for nb+sv+fi
+de                0 titles for nb+sv+fi
+at                0 titles for nb+sv+fi
+ch                0 titles for nb+sv+fi
+nl                0 titles for nb+sv+fi
+be               29 titles for nb+sv+fi
+es                0 titles for nb+sv+fi
+pt                0 titles for nb+sv+fi
+cz                0 titles for nb+sv+fi
+sk                0 titles for nb+sv+fi
+skcz_kozmali      0 titles for nb+sv+fi
+tr                0 titles for nb+sv+fi
+tr2               0 titles for nb+sv+fi
+dk                0 titles for nb+sv+fi
+no             9076 titles for nb+sv+fi
+se             5599 titles for nb+sv+fi
+fi             9740 titles for nb+sv+fi
+lt                0 titles for nb+sv+fi
+lv                0 titles for nb+sv+fi
+cy                0 titles for nb+sv+fi
+sportklub         0 titles for nb+sv+fi
+rytec_it          0 titles for nb+sv+fi
+rytec_it_sm       0 titles for nb+sv+fi
+rytec_gr          0 titles for nb+sv+fi
+rytec_ro          0 titles for nb+sv+fi
+rytec_bg          0 titles for nb+sv+fi
+rytec_hr          0 titles for nb+sv+fi
+rytec_hr_x        0 titles for nb+sv+fi
+rytec_hr_sm       0 titles for nb+sv+fi
+rytec_rs          0 titles for nb+sv+fi
+rytec_rs_x        0 titles for nb+sv+fi
+rytec_si          0 titles for nb+sv+fi
+rytec_fr          0 titles for nb+sv+fi
+iptvepg_pl        0 titles for nb+sv+fi
+iptvepg_ro        0 titles for nb+sv+fi
+iptvepg_hu        0 titles for nb+sv+fi
+iptvepg_it        0 titles for nb+sv+fi
+iptvepg_gr        0 titles for nb+sv+fi
+iptvepg_tr        0 titles for nb+sv+fi
+iptvepg_il        0 titles for nb+sv+fi
+iptvepg_hr        0 titles for nb+sv+fi
+iptvepg_rs        0 titles for nb+sv+fi
+iptvepg_bg        0 titles for nb+sv+fi
+ro2               0 titles for nb+sv+fi
+tr_digiturk       0 titles for nb+sv+fi
+hr_sigicro        0 titles for nb+sv+fi
+balkan_crypto      0 titles for nb+sv+fi
+tr_akkurt         0 titles for nb+sv+fi
+tr_openepg        0 titles for nb+sv+fi
+al_ilias          0 titles for nb+sv+fi
+gr_ilias          0 titles for nb+sv+fi
+[nb] titles/categories: 2507 known, 0 new | descriptions (36h): 8 new
+[nb] model ready (spm)
+[nb] +5 translated, dictionary 29712, programmes covered 100%, 260s
+[sv] titles/categories: 827 known, 1 new | descriptions (36h): 5 new
+[sv] model ready (spm)
+[sv] +5 translated, dictionary 30426, programmes covered 95%, 264s
+[fi] titles/categories: 2306 known, 0 new | descriptions (36h): 11 new
+[fi] model ready (bpe)
+[fi] +7 translated, dictionary 47023, programmes covered 100%, 271s
+== translate nl+da | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: nl+da, budget 3000s, python 3.12.16
+it                0 titles for nl+da
+pl                0 titles for nl+da
+gr                0 titles for nl+da
+fr                0 titles for nl+da
+ro                0 titles for nl+da
+ua                0 titles for nl+da
+rs                0 titles for nl+da
+hr                0 titles for nl+da
+ba                0 titles for nl+da
+al                0 titles for nl+da
+bg                0 titles for nl+da
+hu                0 titles for nl+da
+il                0 titles for nl+da
+oe_poland         0 titles for nl+da
+de                3 titles for nl+da
+at                0 titles for nl+da
+ch              138 titles for nl+da
+nl            21220 titles for nl+da
+be             4674 titles for nl+da
+es                0 titles for nl+da
+pt                0 titles for nl+da
+cz                0 titles for nl+da
+sk                0 titles for nl+da
+skcz_kozmali      0 titles for nl+da
+tr                0 titles for nl+da
+tr2               0 titles for nl+da
+dk            13001 titles for nl+da
+no                0 titles for nl+da
+se              343 titles for nl+da
+fi                0 titles for nl+da
+lt                0 titles for nl+da
+lv                0 titles for nl+da
+cy                0 titles for nl+da
+sportklub         0 titles for nl+da
+rytec_it          0 titles for nl+da
+rytec_it_sm       0 titles for nl+da
+rytec_gr          0 titles for nl+da
+rytec_ro          0 titles for nl+da
+rytec_bg          0 titles for nl+da
+rytec_hr          0 titles for nl+da
+rytec_hr_x        0 titles for nl+da
+rytec_hr_sm       0 titles for nl+da
+rytec_rs          0 titles for nl+da
+rytec_rs_x        0 titles for nl+da
+rytec_si          0 titles for nl+da
+rytec_fr          0 titles for nl+da
+iptvepg_pl        0 titles for nl+da
+iptvepg_ro        0 titles for nl+da
+iptvepg_hu        0 titles for nl+da
+iptvepg_it        0 titles for nl+da
+iptvepg_gr        0 titles for nl+da
+iptvepg_tr        0 titles for nl+da
+iptvepg_il        0 titles for nl+da
+iptvepg_hr        0 titles for nl+da
+iptvepg_rs        0 titles for nl+da
+iptvepg_bg        0 titles for nl+da
+ro2               0 titles for nl+da
+tr_digiturk       0 titles for nl+da
+hr_sigicro        0 titles for nl+da
+balkan_crypto      0 titles for nl+da
+tr_akkurt         0 titles for nl+da
+tr_openepg        0 titles for nl+da
+al_ilias          0 titles for nl+da
+gr_ilias          0 titles for nl+da
+[nl] titles/categories: 5156 known, 0 new | descriptions (36h): 29 new
+[nl] model ready (spm)
+[nl] +26 translated, dictionary 82791, programmes covered 100%, 255s
+[da] titles/categories: 2951 known, 0 new | descriptions (36h): 42 new
+[da] model ready (bpe)
+[da] +35 translated, dictionary 79108, programmes covered 100%, 264s
+== translate pl | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: pl, budget 3000s, python 3.12.16
+it                0 titles for pl
+pl            84041 titles for pl
+gr                0 titles for pl
+fr                0 titles for pl
+ro                0 titles for pl
+ua                0 titles for pl
+rs                0 titles for pl
+hr                0 titles for pl
+ba                0 titles for pl
+al                0 titles for pl
+bg                0 titles for pl
+hu                0 titles for pl
+il                0 titles for pl
+oe_poland     18936 titles for pl
+de                0 titles for pl
+at                0 titles for pl
+ch              321 titles for pl
+nl                0 titles for pl
+be              913 titles for pl
+es                0 titles for pl
+pt                0 titles for pl
+cz                0 titles for pl
+sk                0 titles for pl
+skcz_kozmali      0 titles for pl
+tr                0 titles for pl
+tr2               0 titles for pl
+dk                0 titles for pl
+no                0 titles for pl
+se              154 titles for pl
+fi                0 titles for pl
+lt                0 titles for pl
+lv                0 titles for pl
+cy                0 titles for pl
+sportklub         0 titles for pl
+rytec_it          0 titles for pl
+rytec_it_sm       0 titles for pl
+rytec_gr          0 titles for pl
+rytec_ro          0 titles for pl
+rytec_bg         19 titles for pl
+rytec_hr          0 titles for pl
+rytec_hr_x        0 titles for pl
+rytec_hr_sm       0 titles for pl
+rytec_rs          0 titles for pl
+rytec_rs_x        0 titles for pl
+rytec_si          0 titles for pl
+rytec_fr          0 titles for pl
+iptvepg_pl    13083 titles for pl
+iptvepg_ro        0 titles for pl
+iptvepg_hu        0 titles for pl
+iptvepg_it        0 titles for pl
+iptvepg_gr        0 titles for pl
+iptvepg_tr        0 titles for pl
+iptvepg_il        0 titles for pl
+iptvepg_hr        0 titles for pl
+iptvepg_rs        0 titles for pl
+iptvepg_bg        0 titles for pl
+ro2               0 titles for pl
+tr_digiturk       0 titles for pl
+hr_sigicro        0 titles for pl
+balkan_crypto      0 titles for pl
+tr_akkurt         0 titles for pl
+tr_openepg        0 titles for pl
+al_ilias          0 titles for pl
+gr_ilias          0 titles for pl
+[pl] titles/categories: 16360 known, 0 new | descriptions (36h): 42 new
+[pl] model ready (spm)
+[pl] +37 translated, dictionary 260000, programmes covered 100%, 264s
+== translate ro+hu | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: ro+hu, budget 3000s, python 3.12.16
+it                0 titles for ro+hu
+pl                0 titles for ro+hu
+gr                0 titles for ro+hu
+fr                0 titles for ro+hu
+ro            32621 titles for ro+hu
+ua                0 titles for ro+hu
+rs                0 titles for ro+hu
+hr                0 titles for ro+hu
+ba                0 titles for ro+hu
+al                0 titles for ro+hu
+bg                0 titles for ro+hu
+hu            15859 titles for ro+hu
+il                0 titles for ro+hu
+oe_poland         0 titles for ro+hu
+de                0 titles for ro+hu
+at                0 titles for ro+hu
+ch              905 titles for ro+hu
+nl                0 titles for ro+hu
+be               94 titles for ro+hu
+es                0 titles for ro+hu
+pt                0 titles for ro+hu
+cz                0 titles for ro+hu
+sk                0 titles for ro+hu
+skcz_kozmali  32621 titles for ro+hu
+tr                0 titles for ro+hu
+tr2               0 titles for ro+hu
+dk                0 titles for ro+hu
+no                0 titles for ro+hu
+se              230 titles for ro+hu
+fi                0 titles for ro+hu
+lt                0 titles for ro+hu
+lv                0 titles for ro+hu
+cy                0 titles for ro+hu
+sportklub         0 titles for ro+hu
+rytec_it          0 titles for ro+hu
+rytec_it_sm       0 titles for ro+hu
+rytec_gr          0 titles for ro+hu
+rytec_ro      15201 titles for ro+hu
+rytec_bg        103 titles for ro+hu
+rytec_hr          0 titles for ro+hu
+rytec_hr_x        0 titles for ro+hu
+rytec_hr_sm       0 titles for ro+hu
+rytec_rs          0 titles for ro+hu
+rytec_rs_x        0 titles for ro+hu
+rytec_si          0 titles for ro+hu
+rytec_fr          0 titles for ro+hu
+iptvepg_pl        0 titles for ro+hu
+iptvepg_ro    40398 titles for ro+hu
+iptvepg_hu    27939 titles for ro+hu
+iptvepg_it        0 titles for ro+hu
+iptvepg_gr        0 titles for ro+hu
+iptvepg_tr        0 titles for ro+hu
+iptvepg_il        0 titles for ro+hu
+iptvepg_hr        0 titles for ro+hu
+iptvepg_rs        0 titles for ro+hu
+iptvepg_bg        0 titles for ro+hu
+ro2           10945 titles for ro+hu
+tr_digiturk       0 titles for ro+hu
+hr_sigicro        0 titles for ro+hu
+balkan_crypto      0 titles for ro+hu
+tr_akkurt         0 titles for ro+hu
+tr_openepg        0 titles for ro+hu
+al_ilias          0 titles for ro+hu
+gr_ilias          0 titles for ro+hu
+[ro] titles/categories: 13348 known, 3 new | descriptions (36h): 73 new
+[ro] model ready (bpe)
+[ro] +69 translated, dictionary 73023, programmes covered 99%, 263s
+[hu] titles/categories: 7678 known, 10 new | descriptions (36h): 117 new
+[hu] model ready (bpe)
+[hu] +59 translated, dictionary 95717, programmes covered 99%, 281s
+== translate sl+sq | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: sl+sq, budget 3000s, python 3.12.16
+it                0 titles for sl+sq
+pl                0 titles for sl+sq
+gr                0 titles for sl+sq
+fr                0 titles for sl+sq
+ro                0 titles for sl+sq
+ua                0 titles for sl+sq
+rs            76081 titles for sl+sq
+hr            16483 titles for sl+sq
+ba            17846 titles for sl+sq
+al            10408 titles for sl+sq
+bg                0 titles for sl+sq
+hu                0 titles for sl+sq
+il                0 titles for sl+sq
+oe_poland         0 titles for sl+sq
+de                0 titles for sl+sq
+at                0 titles for sl+sq
+ch             4391 titles for sl+sq
+nl                0 titles for sl+sq
+be              103 titles for sl+sq
+es                0 titles for sl+sq
+pt                0 titles for sl+sq
+cz                0 titles for sl+sq
+sk                0 titles for sl+sq
+skcz_kozmali      0 titles for sl+sq
+tr                0 titles for sl+sq
+tr2               0 titles for sl+sq
+dk                0 titles for sl+sq
+no                0 titles for sl+sq
+se              364 titles for sl+sq
+fi                0 titles for sl+sq
+lt                0 titles for sl+sq
+lv                0 titles for sl+sq
+cy                0 titles for sl+sq
+sportklub       902 titles for sl+sq
+rytec_it        101 titles for sl+sq
+rytec_it_sm       0 titles for sl+sq
+rytec_gr          0 titles for sl+sq
+rytec_ro          0 titles for sl+sq
+rytec_bg          0 titles for sl+sq
+rytec_hr       8386 titles for sl+sq
+rytec_hr_x     8336 titles for sl+sq
+rytec_hr_sm    6427 titles for sl+sq
+rytec_rs       7020 titles for sl+sq
+rytec_rs_x    10233 titles for sl+sq
+rytec_si       4476 titles for sl+sq
+rytec_fr          0 titles for sl+sq
+iptvepg_pl        0 titles for sl+sq
+iptvepg_ro        0 titles for sl+sq
+iptvepg_hu        0 titles for sl+sq
+iptvepg_it        0 titles for sl+sq
+iptvepg_gr        0 titles for sl+sq
+iptvepg_tr        0 titles for sl+sq
+iptvepg_il        0 titles for sl+sq
+iptvepg_hr    31865 titles for sl+sq
+iptvepg_rs    26964 titles for sl+sq
+iptvepg_bg        0 titles for sl+sq
+ro2               0 titles for sl+sq
+tr_digiturk       0 titles for sl+sq
+hr_sigicro    44224 titles for sl+sq
+balkan_crypto  27223 titles for sl+sq
+tr_akkurt         0 titles for sl+sq
+tr_openepg        0 titles for sl+sq
+al_ilias       9551 titles for sl+sq
+gr_ilias          0 titles for sl+sq
+[sl] titles/categories: 26017 known, 13 new | descriptions (36h): 362 new
+[sl] model ready (spm)
+[sl] +293 translated, dictionary 260000, programmes covered 99%, 304s
+[sq] titles/categories: 3989 known, 0 new | descriptions (36h): 7 new
+[sq] model ready (spm)
+[sq] +6 translated, dictionary 42801, programmes covered 100%, 308s
+== translate uk+ru | "Ubuntu 26.04.1 LTS" | Python 3.14.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/trenv/bin/python3 -m pip install --upgrade pip
+== python: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 (Python 3.12.16)
+languages: uk+ru, budget 3000s, python 3.12.16
+it               23 titles for uk+ru
+pl                0 titles for uk+ru
+gr                0 titles for uk+ru
+fr                0 titles for uk+ru
+ro                0 titles for uk+ru
+ua            62444 titles for uk+ru
+rs             1141 titles for uk+ru
+hr              117 titles for uk+ru
+ba               23 titles for uk+ru
+al                0 titles for uk+ru
+bg                0 titles for uk+ru
+hu                0 titles for uk+ru
+il                0 titles for uk+ru
+oe_poland         0 titles for uk+ru
+de                0 titles for uk+ru
+at                0 titles for uk+ru
+ch              287 titles for uk+ru
+nl                0 titles for uk+ru
+be               56 titles for uk+ru
+es                0 titles for uk+ru
+pt                0 titles for uk+ru
+cz                0 titles for uk+ru
+sk                0 titles for uk+ru
+skcz_kozmali      0 titles for uk+ru
+tr                0 titles for uk+ru
+tr2               0 titles for uk+ru
+dk                0 titles for uk+ru
+no                0 titles for uk+ru
+se                2 titles for uk+ru
+fi                0 titles for uk+ru
+lt                0 titles for uk+ru
+lv                0 titles for uk+ru
+cy                0 titles for uk+ru
+sportklub         0 titles for uk+ru
+rytec_it          0 titles for uk+ru
+rytec_it_sm       0 titles for uk+ru
+rytec_gr          0 titles for uk+ru
+rytec_ro          0 titles for uk+ru
+rytec_bg          0 titles for uk+ru
+rytec_hr        264 titles for uk+ru
+rytec_hr_x        0 titles for uk+ru
+rytec_hr_sm       0 titles for uk+ru
+rytec_rs        187 titles for uk+ru
+rytec_rs_x      234 titles for uk+ru
+rytec_si          0 titles for uk+ru
+rytec_fr          0 titles for uk+ru
+iptvepg_pl        0 titles for uk+ru
+iptvepg_ro        0 titles for uk+ru
+iptvepg_hu        0 titles for uk+ru
+iptvepg_it        0 titles for uk+ru
+iptvepg_gr        0 titles for uk+ru
+iptvepg_tr        0 titles for uk+ru
+iptvepg_il        0 titles for uk+ru
+iptvepg_hr        0 titles for uk+ru
+iptvepg_rs       13 titles for uk+ru
+iptvepg_bg        0 titles for uk+ru
+ro2               0 titles for uk+ru
+tr_digiturk       0 titles for uk+ru
+hr_sigicro      243 titles for uk+ru
+balkan_crypto      2 titles for uk+ru
+tr_akkurt         0 titles for uk+ru
+tr_openepg        0 titles for uk+ru
+al_ilias          0 titles for uk+ru
+gr_ilias          0 titles for uk+ru
+[uk] titles/categories: 33 known, 0 new | descriptions (36h): 0 new
+[uk] +0 translated, dictionary 80, programmes covered 100%, 239s
+[ru] titles/categories: 25937 known, 9 new | descriptions (36h): 1 new
+[ru] model ready (spm)
+[ru] +0 translated, dictionary 195062, programmes covered 99%, 247s

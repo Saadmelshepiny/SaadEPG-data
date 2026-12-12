@@ -1,0 +1,31 @@
+ar_lbci      80 programmes
+[SaadEPG] Tunisia TV 69c593d18d6cac7a55cd575c: The read operation timed out
+ar_tunisia   134 programmes
+[SaadEPG] TRT Arabi: HTTP Error 403: Forbidden
+ar_trt       0 programmes
+sat.tv merged: 7/8 West 0 channels (0 Arabic named in English too), 0 programmes | Hot Bird 0 channels, 0 programmes
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:248: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).date()
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:303: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).date()
+alkass: 0 channels with programmes, 0 programmes
+art ART Aflam 1: 11 films
+art ART Aflam 2: 11 films
+art: 22 programmes
+snrt Athaqafia: 184 programmes
+snrt Assadissa: 511 programmes
+snrt Al Aoula Laayoune: 58 programmes
+snrt Tamazight: 78 programmes
+snrt Arryadia: 0 programmes
+snrt: 831 programmes
+medi1 Medi1 TV Arabic: 48 programmes
+medi1 Medi1 TV Maghreb: 21 programmes
+medi1 Medi1 TV Afrique: 33 programmes
+medi1: 102 programmes
+almanar: no page for 2026-12-13
+almanar: 27 programmes
+crowd: 0 comments, 0 complete uploads, 0 old comments deleted
+crowd: 0 links by hand (0 uploads with links)
+crowd: 0 channels without a guide sent what they aired
+crowd: 0 Arabic channels from the receiver's satellite guide
+picons: 1207 logos of 2026-12-07 kept
