@@ -1,6 +1,6 @@
 {
- "version": "3.1.72",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.72_all.ipk",
- "sha256": "f82db35b1eb3c8261e1be22806bf61d0c2dc8211a65e3548fe58b5ef9aa8d327",
- "notes": "Saad Core 0.7: بوت البلوجين القديم اتشال خالص، وتليجرام بقى من بوت Saad Core بس بأزرار Saad EPG. التحديث المركزي من Saad Core بقى شغال، ومعاه رجوع للنسخة اللي قبلها."
+ "version": "3.1.73",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.73_all.ipk",
+ "sha256": "aade4c5afca4bd02fb219be299402cb5f93ae2aae66e08a784ab4d494a2a4960",
+ "notes": "Saad Core 0.9: فحص صحة Saad EPG، والمواقع المشتركة (الموقع الواقف ماحدش بيجربه)، والشغل الدوري بقى من جدولة Saad Core، وسطور في /history، وindex.json للتحديث المركزي."
 }

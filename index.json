@@ -1,0 +1,12 @@
+{
+ "plugins": {
+  "enigma2-plugin-extensions-saadepg": {
+   "date": "2026-12-16",
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.73_all.ipk",
+   "notes": "Saad Core 0.9: فحص صحة Saad EPG، والمواقع المشتركة (الموقع الواقف ماحدش بيجربه)، والشغل الدوري بقى من جدولة Saad Core، وسطور في /history، وindex.json للتحديث المركزي.",
+   "sha256": "aade4c5afca4bd02fb219be299402cb5f93ae2aae66e08a784ab4d494a2a4960",
+   "version": "3.1.73"
+  }
+ },
+ "updated": "2026-12-16T18:30:33Z"
+}
