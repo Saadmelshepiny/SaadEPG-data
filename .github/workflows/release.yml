@@ -1,0 +1,37 @@
+# One GitHub release per Saad EPG version (Saad Core 1.0 looks at the releases every 5 minutes).
+# tools/publish_public.py (private repo) pushes the new ipk and saadepg.json to this branch; this makes
+# release v<version> with the ipk and its .sha256 file, once.
+name: Release
+on:
+  push:
+    branches: [release]
+    paths: ['saadepg.json']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Make the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          ver=$(python3 -c "import json;print(json.load(open('saadepg.json'))['version'])")
+          ipk="enigma2-plugin-extensions-saadepg_${ver}_all.ipk"
+          want=$(python3 -c "import json;print(json.load(open('saadepg.json'))['sha256'])")
+          have=$(sha256sum "$ipk" | cut -d' ' -f1)
+          [ "$want" = "$have" ] || { echo "sha256 differs"; exit 1; }
+          if gh release view "v${ver}" --repo "$REPO" >/dev/null 2>&1; then
+            echo "v${ver} is there already"; exit 0
+          fi
+          echo "$have  $ipk" > "${ipk}.sha256"
+          python3 -c "import json;print(json.load(open('saadepg.json')).get('notes',''))" > notes.txt
+          gh release create "v${ver}" "$ipk" "${ipk}.sha256" --repo "$REPO" --target release \
+            --title "Saad EPG ${ver}" --notes-file notes.txt --latest
