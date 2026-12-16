@@ -1,0 +1,30 @@
+{
+ "generated_utc": "2026-12-16 09:02:05",
+ "pages": {
+  "lstv_comp": {
+   "url": "https://www.livesoccertv.com/competitions/egypt/premier-league/",
+   "status": 200,
+   "final_url": "https://www.livesoccertv.com/competitions/egypt/premier-league/",
+   "bytes": 250127,
+   "content_type": "text/html; charset=UTF-8",
+   "file": "probe/lstv_comp.html"
+  },
+  "lstv_on": {
+   "url": "https://www.livesoccertv.com/channels/on-sport-egypt/",
+   "status": 200,
+   "final_url": "https://www.livesoccertv.com/channels/on-sport-egypt/",
+   "bytes": 213665,
+   "content_type": "text/html; charset=UTF-8",
+   "file": "probe/lstv_on.html"
+  },
+  "lstv_robots": {
+   "url": "https://www.livesoccertv.com/robots.txt",
+   "status": 200,
+   "final_url": "https://www.livesoccertv.com/robots.txt",
+   "bytes": 129,
+   "content_type": "text/plain;charset=UTF-8",
+   "file": "probe/lstv_robots.html"
+  }
+ },
+ "feeds": {}
+}
