@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-16",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.73_all.ipk",
-   "notes": "Saad Core 0.9: فحص صحة Saad EPG، والمواقع المشتركة (الموقع الواقف ماحدش بيجربه)، والشغل الدوري بقى من جدولة Saad Core، وسطور في /history، وindex.json للتحديث المركزي.",
-   "sha256": "aade4c5afca4bd02fb219be299402cb5f93ae2aae66e08a784ab4d494a2a4960",
-   "version": "3.1.73"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.74_all.ipk",
+   "notes": "Saad Core 1.0: صندوق الرسايل. Saad EPG بيرد على كل رسالة، وبيصلّح لوحده اللي ينفع: دليل قديم بيبدأ تحديث، هارد مليان بينضّف، والوضع الآمن بيبعتلك زرار. تنبيه الريسيفر بيوقف التحديث التلقائي. وكل نسخة بقت GitHub release.",
+   "sha256": "12239eb185ecbdfba72725a3c737c592c8f0051753b9ead6c2e5496689ff9aa1",
+   "version": "3.1.74"
   }
  },
- "updated": "2026-12-16T18:30:33Z"
+ "updated": "2026-12-16T19:19:46Z"
 }
