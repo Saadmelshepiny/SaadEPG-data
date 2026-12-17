@@ -1,6 +1,6 @@
 {
- "version": "3.1.75",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.75_all.ipk",
- "sha256": "6409f34267327c68a2e91ed4de24787d78c92de49c577e32b329ff6768908b14",
- "notes": "Saad Core 1.0.4: البوسترات والملفات رجعت في بوت النواة. الوقفات والوقوع بيترد عليهم بالتصليح اللي جاي ونسخته. المشاكل اللي مش معروف صاحبها: Saad EPG بياخد بتاعته وبيرفض اللي مش بتاعته. رقم النسخة متظبط."
+ "version": "3.1.76",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.76_all.ipk",
+ "sha256": "8a6a02450a598267482a4415aa31ccae0c57f6af0479f21ecd3923281211dbe2",
+ "notes": "films.json: الاسم الأصلي للفيلم (original_title زي La casa) جاي من السحابة. delay_f بالكسور من بلوجين الترجمة. الرقم والبوستر والاسم لنفس الفيلم دايمًا."
 }
