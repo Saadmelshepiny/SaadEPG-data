@@ -1,6 +1,6 @@
 {
- "version": "3.1.76",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.76_all.ipk",
- "sha256": "8a6a02450a598267482a4415aa31ccae0c57f6af0479f21ecd3923281211dbe2",
- "notes": "films.json: الاسم الأصلي للفيلم (original_title زي La casa) جاي من السحابة. delay_f بالكسور من بلوجين الترجمة. الرقم والبوستر والاسم لنفس الفيلم دايمًا."
+ "version": "3.1.77",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.77_all.ipk",
+ "sha256": "0835f276c8e3d5423b9c2035f95d074b42c1e58fb166fa76a2413b90de3ba1d3",
+ "notes": "اللوج مبقاش بيكتب أي سر: المفاتيح والتوكنات والباسوردات اللي في الروابط بتتخفى قبل الكتابة، لأن Saad Core بقى بيعرض اللوج لايف في صفحة الويب. اسم الحزمة ورقم النسخة مطابقين للـ ipk عشان التسطيب التلقائي بعد التفليش."
 }
