@@ -1,6 +1,6 @@
 {
- "version": "3.1.79",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.79_all.ipk",
- "sha256": "903a463c512ef73c247a45235ba6fb9eec36de656b18a454cb4d7c9a21433e0b",
- "notes": "التحديث بقى بياخد المعالج بس في الوقت اللي محدش تاني محتاجه (SCHED_IDLE)، والهارد بنفس الطريقة. الصورة والصوت مبقوش يقطّعوا وقت التحديث."
+ "version": "3.1.80",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.80_all.ipk",
+ "sha256": "1dc71ceb667fe4150cb97339c18d18e58b3fbf4c86bfaba64d56539256fbdfdf",
+ "notes": "تصليح زيادة ذاكرة الواجهة: نسخ state.json القديمة ما بقتش بتتحفظ في الذاكرة (كانت لحد 256 نسخة)"
 }
