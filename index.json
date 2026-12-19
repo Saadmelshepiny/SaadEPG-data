@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-19",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.81_all.ipk",
-   "notes": "ذاكرة الواجهة: جدول أوقات القنوات (our_times) ما بقاش بيفضل في الذاكرة، وجداول التحديث بتتفضّى أول ما يخلص",
-   "sha256": "8b21e448a0382510343d0506ebecb68564175294cde9646f9f06aab2ad9fd31e",
-   "version": "3.1.81"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.82_all.ipk",
+   "notes": "ذاكرة الواجهة: جدول كل قنوات السحابة ما بقاش بيتحفظ، وجداول البحث عن الأدلة بتتشال بعد 10 دقايق من غير استخدام",
+   "sha256": "9bc7c2a0727c31fa6c904edf094b0572a645b740acad1540299af2c68d263028",
+   "version": "3.1.82"
   }
  },
- "updated": "2026-12-19T17:19:46Z"
+ "updated": "2026-12-19T19:17:18Z"
 }
