@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-19",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.78_all.ipk",
-   "notes": "مراجعة الكود: مع Saad Core منفذ 8899 بقى لـ XMLTV/M3U بس والصفحة على 8787. state.json و blacklist.eit مبقوش يضيعوا تغييرات بين الـ threads. الاستيراد على دفعات أصغر (صورة أنعم وقت التحديث). مسح القمر بالليل بيستنى لو في تسجيل هيبدأ خلال ربع ساعة. bouquets.tv بيتكتب بأمان. ملف التسجيل مبقاش بيطلع فاض",
-   "sha256": "c06c63c38b3c7757c630cb18247c995b68d52e25ca7d81d144f709b0a0533347",
-   "version": "3.1.78"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.79_all.ipk",
+   "notes": "التحديث بقى بياخد المعالج بس في الوقت اللي محدش تاني محتاجه (SCHED_IDLE)، والهارد بنفس الطريقة. الصورة والصوت مبقوش يقطّعوا وقت التحديث.",
+   "sha256": "903a463c512ef73c247a45235ba6fb9eec36de656b18a454cb4d7c9a21433e0b",
+   "version": "3.1.79"
   }
  },
- "updated": "2026-12-19T06:51:25Z"
+ "updated": "2026-12-19T07:22:08Z"
 }
