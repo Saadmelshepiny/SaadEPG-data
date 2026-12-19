@@ -1,6 +1,6 @@
 {
- "version": "3.1.77",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.77_all.ipk",
- "sha256": "0835f276c8e3d5423b9c2035f95d074b42c1e58fb166fa76a2413b90de3ba1d3",
- "notes": "اللوج مبقاش بيكتب أي سر: المفاتيح والتوكنات والباسوردات اللي في الروابط بتتخفى قبل الكتابة، لأن Saad Core بقى بيعرض اللوج لايف في صفحة الويب. اسم الحزمة ورقم النسخة مطابقين للـ ipk عشان التسطيب التلقائي بعد التفليش."
+ "version": "3.1.78",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.78_all.ipk",
+ "sha256": "c06c63c38b3c7757c630cb18247c995b68d52e25ca7d81d144f709b0a0533347",
+ "notes": "مراجعة الكود: مع Saad Core منفذ 8899 بقى لـ XMLTV/M3U بس والصفحة على 8787. state.json و blacklist.eit مبقوش يضيعوا تغييرات بين الـ threads. الاستيراد على دفعات أصغر (صورة أنعم وقت التحديث). مسح القمر بالليل بيستنى لو في تسجيل هيبدأ خلال ربع ساعة. bouquets.tv بيتكتب بأمان. ملف التسجيل مبقاش بيطلع فاض"
 }
