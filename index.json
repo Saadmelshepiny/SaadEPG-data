@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-21",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.84_all.ipk",
-   "notes": "مباريات LiveOnSat: قنوات الرياضة العربية (أون سبورت، أبوظبي، دبي، الشارقة، SSC، الكأس...) بتتربط حتى لو الاسم مكتوب بشكل تاني أو بالعربي، وأسامي الأندية المصرية بالعربي في الوصف",
-   "sha256": "1c06f534b5adeb557bc88e61b334461f46b7d0e63a656709d547694a5f1b70d2",
-   "version": "3.1.84"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.85_all.ipk",
+   "notes": "مباريات LiveOnSat من الملف المتفق عليه (LiveOnSat 3.18): القناة المؤكدة على طبقك بتتربط برقمها، وأسامي الماتش والبطولة بالعربي، والتحديث أول ما LiveOnSat يكتب الملف",
+   "sha256": "5e1c5757de736ffdb81ef850fed26b94205e38a1e896f35c46d0e9a0a7bfd230",
+   "version": "3.1.85"
   }
  },
- "updated": "2026-12-21T07:45:12Z"
+ "updated": "2026-12-21T07:47:59Z"
 }
