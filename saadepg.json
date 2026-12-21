@@ -1,6 +1,6 @@
 {
- "version": "3.1.82",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.82_all.ipk",
- "sha256": "9bc7c2a0727c31fa6c904edf094b0572a645b740acad1540299af2c68d263028",
- "notes": "ذاكرة الواجهة: جدول كل قنوات السحابة ما بقاش بيتحفظ، وجداول البحث عن الأدلة بتتشال بعد 10 دقايق من غير استخدام"
+ "version": "3.1.83",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.83_all.ipk",
+ "sha256": "81b74b317db62612f4f296ca69411e7d644bf608460175b3e1fa81ccb0af8397",
+ "notes": "مباريات LiveOnSat كدليل لقنوات الرياضة اللي ما لهاش أي دليل (بالاسم المطابق بس، والمدة تقريبية)"
 }
