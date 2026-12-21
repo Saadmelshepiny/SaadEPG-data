@@ -1,6 +1,6 @@
 {
- "version": "3.1.85",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.85_all.ipk",
- "sha256": "5e1c5757de736ffdb81ef850fed26b94205e38a1e896f35c46d0e9a0a7bfd230",
- "notes": "مباريات LiveOnSat من الملف المتفق عليه (LiveOnSat 3.18): القناة المؤكدة على طبقك بتتربط برقمها، وأسامي الماتش والبطولة بالعربي، والتحديث أول ما LiveOnSat يكتب الملف"
+ "version": "3.1.86",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.86_all.ipk",
+ "sha256": "cba422723e30aa1c3a70e14d93ada122dd117f44795c457d43147e0522e83399",
+ "notes": "مباريات LiveOnSat 3.18.1: السلة واليد والطائرة والتنس كمان، لكل لعبة علامتها ومدتها التقريبية"
 }
