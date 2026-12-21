@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-21",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.86_all.ipk",
-   "notes": "مباريات LiveOnSat 3.18.1: السلة واليد والطائرة والتنس كمان، لكل لعبة علامتها ومدتها التقريبية",
-   "sha256": "cba422723e30aa1c3a70e14d93ada122dd117f44795c457d43147e0522e83399",
-   "version": "3.1.86"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.87_all.ipk",
+   "notes": "مباريات LiveOnSat: Zamalek Sports بتتعرف، والقناة من غير رقم (Sharjah Sport HD) هي رقم 1",
+   "sha256": "20688b0467bbd042fe7a8b5b941a8a5faffb0c901ed0c3fb2ab79226f21dbc10",
+   "version": "3.1.87"
   }
  },
- "updated": "2026-12-21T11:41:05Z"
+ "updated": "2026-12-21T17:38:58Z"
 }
