@@ -1,12 +1,12 @@
 {
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
-   "date": "2026-12-21",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.87_all.ipk",
-   "notes": "مباريات LiveOnSat: Zamalek Sports بتتعرف، والقناة من غير رقم (Sharjah Sport HD) هي رقم 1",
-   "sha256": "20688b0467bbd042fe7a8b5b941a8a5faffb0c901ed0c3fb2ab79226f21dbc10",
-   "version": "3.1.87"
+   "date": "2026-12-23",
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.88_all.ipk",
+   "notes": "قنوات الفيد في قائمة القمر اللي ليها نفس رقم خدمة قناة من الباقات ما بقتش تاخد دليلها الغلط: القناة دي ما بيتحطلهاش دليل (إلا لو ربطتها بإيدك)",
+   "sha256": "bb2dc9362670342ff072b313263c9bf16aedbaeb6d6b3f8cce4de38ef3d08030",
+   "version": "3.1.88"
   }
  },
- "updated": "2026-12-21T17:38:58Z"
+ "updated": "2026-12-23T15:51:05Z"
 }
