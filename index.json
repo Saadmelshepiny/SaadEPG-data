@@ -1,12 +1,12 @@
 {
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
-   "date": "2026-12-23",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.88_all.ipk",
-   "notes": "قنوات الفيد في قائمة القمر اللي ليها نفس رقم خدمة قناة من الباقات ما بقتش تاخد دليلها الغلط: القناة دي ما بيتحطلهاش دليل (إلا لو ربطتها بإيدك)",
-   "sha256": "bb2dc9362670342ff072b313263c9bf16aedbaeb6d6b3f8cce4de38ef3d08030",
-   "version": "3.1.88"
+   "date": "2026-12-27",
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.89_all.ipk",
+   "notes": "وقفات الصورة: متابعة القناة اللي شغالة بقت في thread، ملف أفلام السحابة بيتقري قناة قناة، الكتابة في EPG على دفعات أصغر، وأقل قراية من الهارد",
+   "sha256": "44d02b71f6c06e0f26cefb5a1a2b54469be36a45b80c8f959c25a4d4e35f1313",
+   "version": "3.1.89"
   }
  },
- "updated": "2026-12-23T15:51:05Z"
+ "updated": "2026-12-27T08:50:09Z"
 }

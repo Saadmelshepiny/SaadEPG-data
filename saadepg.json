@@ -1,6 +1,6 @@
 {
- "version": "3.1.88",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.88_all.ipk",
- "sha256": "bb2dc9362670342ff072b313263c9bf16aedbaeb6d6b3f8cce4de38ef3d08030",
- "notes": "قنوات الفيد في قائمة القمر اللي ليها نفس رقم خدمة قناة من الباقات ما بقتش تاخد دليلها الغلط: القناة دي ما بيتحطلهاش دليل (إلا لو ربطتها بإيدك)"
+ "version": "3.1.89",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.89_all.ipk",
+ "sha256": "44d02b71f6c06e0f26cefb5a1a2b54469be36a45b80c8f959c25a4d4e35f1313",
+ "notes": "وقفات الصورة: متابعة القناة اللي شغالة بقت في thread، ملف أفلام السحابة بيتقري قناة قناة، الكتابة في EPG على دفعات أصغر، وأقل قراية من الهارد"
 }
