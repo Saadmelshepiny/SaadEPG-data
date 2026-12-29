@@ -2,11 +2,11 @@
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
    "date": "2026-12-29",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.90_all.ipk",
-   "notes": "الكتابة في EPG على دفعات أصغر كمان (200)، والبلوجين بيبلّغ Saad Core إن الوقفة اتصلّحت لما النسخة الموعودة تشتغل 12 ساعة من غير ما ترجع",
-   "sha256": "1ee0d0aa3cd0b2b40028581a0fe4b257091d51729164cc657efdfb3a723283c8",
-   "version": "3.1.90"
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.91_all.ipk",
+   "notes": "قنوات الفيد بقت بتتمنع فعلًا؛ الحارس بيوصل تنبيه وبيفضل واقف لحد المراجعة؛ مركز المباريات من ملف LiveOnSat؛ دفعات EPG بتتظبط حسب الوقت؛ تصليحات أمان صغيرة",
+   "sha256": "bb425bb0a6362143e52bd3441963ba684a072cff05438d657dbe3c0658dc4199",
+   "version": "3.1.91"
   }
  },
- "updated": "2026-12-29T11:08:34Z"
+ "updated": "2026-12-29T12:00:09Z"
 }
