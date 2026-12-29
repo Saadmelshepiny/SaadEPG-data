@@ -1,12 +1,12 @@
 {
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
-   "date": "2026-12-27",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.89_all.ipk",
-   "notes": "وقفات الصورة: متابعة القناة اللي شغالة بقت في thread، ملف أفلام السحابة بيتقري قناة قناة، الكتابة في EPG على دفعات أصغر، وأقل قراية من الهارد",
-   "sha256": "44d02b71f6c06e0f26cefb5a1a2b54469be36a45b80c8f959c25a4d4e35f1313",
-   "version": "3.1.89"
+   "date": "2026-12-29",
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.90_all.ipk",
+   "notes": "الكتابة في EPG على دفعات أصغر كمان (200)، والبلوجين بيبلّغ Saad Core إن الوقفة اتصلّحت لما النسخة الموعودة تشتغل 12 ساعة من غير ما ترجع",
+   "sha256": "1ee0d0aa3cd0b2b40028581a0fe4b257091d51729164cc657efdfb3a723283c8",
+   "version": "3.1.90"
   }
  },
- "updated": "2026-12-27T08:50:09Z"
+ "updated": "2026-12-29T11:08:34Z"
 }
