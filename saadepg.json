@@ -1,6 +1,6 @@
 {
- "version": "3.1.91",
- "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.91_all.ipk",
- "sha256": "bb425bb0a6362143e52bd3441963ba684a072cff05438d657dbe3c0658dc4199",
- "notes": "قنوات الفيد بقت بتتمنع فعلًا؛ الحارس بيوصل تنبيه وبيفضل واقف لحد المراجعة؛ مركز المباريات من ملف LiveOnSat؛ دفعات EPG بتتظبط حسب الوقت؛ تصليحات أمان صغيرة"
+ "version": "3.1.92",
+ "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.92_all.ipk",
+ "sha256": "04512ba2b231119fe0add966c1c892bfcdece42b96eeea3088e2abbd0229d5ef",
+ "notes": "قراية الباقات من الـ main thread بقت أقل: فحص ملفات الباقات كل دقيقتين بالكتير، وملء الرام بيستخدم قايمة آخر تحديث"
 }
