@@ -1,12 +1,12 @@
 {
  "plugins": {
   "enigma2-plugin-extensions-saadepg": {
-   "date": "2026-12-31",
-   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.92_all.ipk",
-   "notes": "قراية الباقات من الـ main thread بقت أقل: فحص ملفات الباقات كل دقيقتين بالكتير، وملء الرام بيستخدم قايمة آخر تحديث",
-   "sha256": "04512ba2b231119fe0add966c1c892bfcdece42b96eeea3088e2abbd0229d5ef",
-   "version": "3.1.92"
+   "date": "2027-01-01",
+   "ipk": "https://raw.githubusercontent.com/Saadmelshepiny/SaadEPG-data/release/enigma2-plugin-extensions-saadepg_3.1.93_all.ipk",
+   "notes": "قايمة القنوات من غير قراية الباقات على الـ main thread (المسلسلات، خريطة الترددات، ملء الرام)",
+   "sha256": "c5c624a1efd7f412b40d7c4bb8d1d491121bd0b224c9943855b8458cb0e89665",
+   "version": "3.1.93"
   }
  },
- "updated": "2026-12-31T07:22:48Z"
+ "updated": "2027-01-01T09:39:36Z"
 }
