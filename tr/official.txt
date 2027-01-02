@@ -1,0 +1,53 @@
+bein names entertainment: 38 channels
+bein names sports: 39 channels
+beIN ar entertainment 2027-01-06: no channel names on the page - day skipped
+beIN en entertainment 2027-01-02: no channel names on the page - day skipped
+beIN en entertainment 2027-01-03: no channel names on the page - day skipped
+beIN en entertainment 2027-01-04: no channel names on the page - day skipped
+beIN en entertainment 2027-01-05: no channel names on the page - day skipped
+beIN en entertainment 2027-01-06: no channel names on the page - day skipped
+beIN ar sports 2027-01-06: no channel names on the page - day skipped
+ar_bein      13523 programmes
+[SaadEPG] LBCI 1: HTTP Error 403: Forbidden
+ar_lbci      0 programmes
+ar_tunisia   153 programmes
+ar_trt       42 programmes
+sat.tv merged: 7/8 West 0 channels (0 Arabic named in English too), 0 programmes | Hot Bird 0 channels, 0 programmes
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:248: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).date()
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:303: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).date()
+/home/runner/work/SaadEPG-data/SaadEPG-data/cloud/extra_sites.py:511: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=off)).date()
+alkass: 0 channels with programmes, 0 programmes
+art ART Aflam 1: 0 films
+art ART Aflam 2: 0 films
+art: 0 programmes
+snrt Athaqafia: 55 programmes
+snrt Assadissa: 155 programmes
+snrt Al Aoula Laayoune: 16 programmes
+snrt Tamazight: 78 programmes
+snrt Arryadia: 0 programmes
+snrt: 304 programmes
+medi1 Medi1 TV Arabic: 48 programmes
+medi1 Medi1 TV Maghreb: 21 programmes
+medi1 Medi1 TV Afrique: 33 programmes
+medi1: 102 programmes
+almanar: no page for 2027-01-03
+almanar: 27 programmes
+aljazeera aljazeera.now: 24 programmes
+aljazeera aljazeera.doc: 24 programmes
+yallakora 2027-01-02: 1 matches on ON Sport (37 match links on the page)
+yallakora 2027-01-03: 0 matches on ON Sport (31 match links on the page)
+yallakora 2027-01-04: 0 matches on ON Sport (9 match links on the page)
+yallakora 2027-01-05: 0 matches on ON Sport (14 match links on the page)
+livesoccertv on-sport-egypt: 1 matches
+livesoccertv on-sport-2-egypt: 0 matches
+livesoccertv on-sport-max: 0 matches
+livesoccertv on-sport-plus: 0 matches
+ON Sport matches: 2
+crowd: 0 comments, 0 complete uploads, 0 old comments deleted
+crowd: 0 links by hand (0 uploads with links)
+crowd: 0 channels without a guide sent what they aired
+crowd: 0 Arabic channels from the receiver's satellite guide
+picons: 1196 logos of 2026-12-29 kept

@@ -1,0 +1,35 @@
+== ayn.om part 1/1: days=5 delay=0 connections=5
+[info] starting...
+[info] loading channels...
+[info] found 4 channel(s)
+[info] loading api data...
+[info] creating queue...
+[info] run:
+[info]   [1/20] ayn.om (ar) - ayn.158/قناة-عمان-العامة - Jan 3, 2027 (48 programs)
+[info]   [2/20] ayn.om (ar) - ayn.158/قناة-عمان-العامة - Jan 2, 2027 (48 programs)
+[info]   [3/20] ayn.om (ar) - ayn.159/قناة-عمان-الرياضية - Jan 2, 2027 (16 programs)
+[info]   [4/20] ayn.om (ar) - ayn.159/قناة-عمان-الرياضية - Jan 3, 2027 (17 programs)
+[info]   [5/20] ayn.om (ar) - ayn.159/قناة-عمان-الرياضية - Jan 4, 2027 (18 programs)
+[info]   [6/20] ayn.om (ar) - ayn.159/قناة-عمان-الرياضية - Jan 5, 2027 (18 programs)
+[info]   [7/20] ayn.om (ar) - ayn.159/قناة-عمان-الرياضية - Jan 6, 2027 (0 programs)
+[info]   [8/20] ayn.om (ar) - ayn.160/قناة-عمان-الثقافية - Jan 2, 2027 (53 programs)
+[info]   [9/20] ayn.om (ar) - ayn.160/قناة-عمان-الثقافية - Jan 3, 2027 (54 programs)
+[info]   [10/20] ayn.om (ar) - ayn.158/قناة-عمان-العامة - Jan 5, 2027 (47 programs)
+[info]   [11/20] ayn.om (ar) - ayn.158/قناة-عمان-العامة - Jan 4, 2027 (47 programs)
+[info]   [12/20] ayn.om (ar) - ayn.160/قناة-عمان-الثقافية - Jan 4, 2027 (53 programs)
+[info]   [13/20] ayn.om (ar) - ayn.160/قناة-عمان-الثقافية - Jan 5, 2027 (54 programs)
+[info]   [14/20] ayn.om (ar) - ayn.158/قناة-عمان-العامة - Jan 6, 2027 (3 programs)
+[info]   [15/20] ayn.om (ar) - ayn.160/قناة-عمان-الثقافية - Jan 6, 2027 (5 programs)
+[info]   [16/20] ayn.om (ar) - ayn.161/قناة-عمان-مباشر - Jan 2, 2027 (48 programs)
+[info]   [17/20] ayn.om (ar) - ayn.161/قناة-عمان-مباشر - Jan 3, 2027 (48 programs)
+[info]   [18/20] ayn.om (ar) - ayn.161/قناة-عمان-مباشر - Jan 4, 2027 (47 programs)
+[info]   [19/20] ayn.om (ar) - ayn.161/قناة-عمان-مباشر - Jan 5, 2027 (47 programs)
+[info]   [20/20] ayn.om (ar) - ayn.161/قناة-عمان-مباشر - Jan 6, 2027 (3 programs)
+[info]   saving to "/home/runner/work/SaadEPG-data/SaadEPG-data/work/out_ayn.om.1.xml"...
+[success]   done in 00h 00m 13s
+0/4 channels without programmes
+total 152
+drwxr-xr-x  2 runner runner   4096 Jan  2 18:59 .
+drwxr-xr-x 10 runner runner   4096 Jan  2 18:58 ..
+-rw-r--r--  1 runner runner 140305 Jan  2 18:59 out_ayn.om.1.xml
+-rw-r--r--  1 runner runner   2316 Jan  2 18:59 out_grablog_ayn.om.1.xml
